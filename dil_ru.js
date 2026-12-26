@@ -1377,4 +1377,46 @@ maç bitti: oyundan {} saniyeden uzun çıktın.|Матч окончен: теб
 rakip öndeydi, galibiyet ona yazıldı.|Соперник вел в счете, поэтому победа за ним.
 uygulamadan çıkarsan maç durur; kalan bekleme hakkın {} sn.|Если выйти из приложения, матч встанет на паузу; остаток паузы: {} с.
 maç bitti: {} saniyelik bekleme hakkın doldu. rakip öndeydi, galibiyet ona yazıldı.|Матч окончен: твой лимит паузы ({} с) исчерпан. Соперник вел в счете, поэтому победа за ним.
-maç bitti: oyundan {} saniyeden uzun çıktın. rakip öndeydi, galibiyet ona yazıldı.|Матч окончен: тебя не было больше {} с. Соперник вел в счете, поэтому победа за ним.`;
+maç bitti: oyundan {} saniyeden uzun çıktın. rakip öndeydi, galibiyet ona yazıldı.|Матч окончен: тебя не было больше {} с. Соперник вел в счете, поэтому победа за ним.
+sahanı seç|Выбери поле
+sonra menüden değiştirebilirsin|Потом можно сменить в меню
+bir sahaya dokun, önünde büyüsün|Коснись поля, чтобы увидеть его
+küçük¤|Маленькое
+orta¤|Среднее
+büyük¤|Большое
+hızlı, bol gol|Быстро, много голов
+dengeli|Баланс
+geniş alan, büyük kale|Простор, большие ворота
+saha|Поле
+kale: normal|Ворота: обычные
+kale: dev|Ворота: огромные
+dev|Огромные
+arkadaşının oyunu eski sürümde, bu yüzden saha orta.|У друга старая версия игры, поэтому поле среднее.
+devam¤|Дальше
+saha nasıldı?|Как тебе поле?
+küçüktü|Маловато
+tam iyi¤|В самый раз
+büyüktü|Великовато
+saha: küçük|Поле: маленькое
+saha: orta|Поле: среднее
+saha: büyük|Поле: большое
+küçük saha|Маленькое поле
+büyük saha|Большое поле
+küçük saha, dev kale|Маленькое, мегаворота
+orta saha, dev kale|Среднее, мегаворота
+büyük saha, dev kale|Большое, мегаворота
+küçük, dev kale|Маленькое, мегаворота
+orta, dev kale|Среднее, мегаворота
+büyük, dev kale|Большое, мегаворота
+küçük¤.|Маленькое.
+orta¤.|Среднее.
+büyük¤.|Большое.
+sıradaki maç: küçük saha. menüden değiştirebilirsin.|Следующий матч: маленькое поле. Сменить можно в меню.
+sıradaki maç: orta saha. menüden değiştirebilirsin.|Следующий матч: среднее поле. Сменить можно в меню.
+sıradaki maç: büyük saha. menüden değiştirebilirsin.|Следующий матч: большое поле. Сменить можно в меню.
+saha: küçük. menüden değiştirebilirsin.|Поле: маленькое. Сменить можно в меню.
+saha: orta. menüden değiştirebilirsin.|Поле: среднее. Сменить можно в меню.
+saha: büyük. menüden değiştirebilirsin.|Поле: большое. Сменить можно в меню.
+zaten en büyük sahadasın. menüden değiştirebilirsin.|Ты уже на самом большом поле. Сменить можно в меню.
+zaten en küçük sahadasın. menüden değiştirebilirsin.|Ты уже на самом маленьком поле. Сменить можно в меню.
+kale:|Ворота:`;

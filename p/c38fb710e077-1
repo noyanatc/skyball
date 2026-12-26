@@ -1,0 +1,443 @@
+u: ona çarpınca dönüşü söner.|今回はTopaçの勝ち。ヒント：ぶつかると回転が止まります。
+topaç'ı yendin!|Topaçに勝った！
+sıradaki maçta onunla sen oynayacaksın.|次の試合はTopaçでプレイできます。
+topaç artık senin!|Topaçはもうあなたのもの！
+dolap'tan istediğin zaman seçebilirsin.|ロッカーでいつでも選べます。
+topaç görevleri: yörünge {}/{} · sapan golü {}/{}|Topaçのミッション：オービット {0}/{1} · スリングゴール {2}/{3}
+adaya topaç geldi|Topaçが島にやってきた
+(yeni karakter)|(新キャラ)
+topaç ile oyna|Topaçでプレイ
+topaç'a karşı oyna|Topaçと対戦
+yörünge {}/{} · sapan golü {}/{}. ikisi de bitince topaç kalıcı olarak senin olur.|オービット {0}/{1} · スリングゴール {2}/{3}。両方クリアすると、Topaçがずっと使えます。
+onu bir maçta yen, sonra onunla sen oyna. hızlanınca topu etrafında döndürür; çarpınca dönüşü söner.|まず試合で勝とう。勝てば次は自分で使えます。スピードに乗るとボールがまわりを回りますが、ぶつかると回転が止まります。
+hızlanınca topu etrafında döndürür. çarp, dönüşü söner.|スピードに乗るとボールがまわりを回る。ぶつかれば止まる。
+görevle|ミッション
+birlikte oyna|いっしょに遊ぶ
+karşısına çık|勝負する
+sekiz yörünge ve iki sapan golüyle sana katılır.|オービット8回とスリングゴール2回で仲間になります。
+parayla alınmaz: önce yen, sonra onunla oyna.|星くずでは買えません。まず勝って、それから使おう。
+kupa koşusu|カップ戦
+koşu bekliyor|カップ戦の続き
+çevik ayak|快速シューズ
+%6 daha hızlı koşar|走りが6%速くなる
+ağır vuruş|ヘビーショット
+şut %30 daha sert|シュートが30%強くなる
+dipsiz depo|底なしタンク
+kor ayak|もえる足
+şutların topu üç kat ısıtır|シュートがボールを3倍熱くする
+hınçlı yankı|仕返しエコー
+gol yiyince bir yankı parçası|失点するとエコーのかけら1個
+cepte rüzgâr|ポケットの風
+her başlangıçta bir rüzgâr parçası|キックオフごとに風のかけら1個
+buz gibi gol|ひえひえゴール
+gol atınca karşı taraf 2,5 saniye donuk başlar|ゴールのあと、相手が2.5秒カチコチで始まる
+erken gol|先制ゴール
+maça 1-0 önde başlar|1-0のリードで試合スタート
+uzun büyü|長もち魔法
+buz, kale ve mıknatıs %40 uzun sürer|氷、ゴール、マグネットが40%長もち
+kazandın {}|{0}で勝利
+sıradaki rakip:|次の相手：
+final:|決勝：
+rövanşa geliyor|がリベンジに来る
+bıraktığın kartlar onda:|残したカードは相手の手に：
+{} bunu istiyor|{0}がねらってる
+bir kart seç, maç başlasın. rakibin istediğini almazsan o kullanır.|カードを1枚選ぶと試合開始。相手がねらうカードを残すと、相手に使われます。
+sonra devam et|あとで続ける
+kupa senin!|優勝だ！
+koşu bitti|カップ戦 終了
+altı maçı da kazandın|6試合ぜんぶ勝ちました
+{} maç kazandın|{0}試合に勝利
+iyi denedin|ナイスファイト
+kartların:|手持ちのカード：
+en iyi koşun: {}/{} · kupa: {}|最高記録：{0}/{1} · 優勝：{2}回
+yeni koşu|もう1回挑戦
+yarım kalan koşun bekliyor: maç {}/{}.|カップ戦が途中です：第{0}試合 / 全{1}試合。
+altı kısa maç. her galibiyette bir kart seçersin; rakibin istediği kartı bırakırsan o kullanır.|短い試合が6つ。勝つたびにカードを1枚選びます。相手がねらうカードを残すと、相手に使われます。
+devam et|続ける
+koşuya başla|挑戦する
+bugün oynanan süre|今日のプレイ時間
+bugün oynanan maç|今日の試合数
+en uzun aralıksız oynama|休まず遊んだ最長時間
+1 dakikadan az|1分未満
+{} dakika|{0}分
+maç {}/{} · {}|試合 {0}/{1} · {2}
+final · {}|決勝 · {0}
+fular|スカーフ
+kendi fuları|専用スカーフ
+fularsız|スカーフなし
+lale|チューリップ
+yörünge|オービット
+kupa|カップ
+her karakterin kendi deseni var. karakter değişince fular da değişir.|キャラごとに専用の柄があります。キャラを変えるとスカーフも変わります。
+boynun boş kalır.|首まわりはすっきり。
+{}. yalnız görünüştür, güç vermez.|{0}。見た目だけで、強さは変わりません。
+25 gol at|25ゴール決める
+5 kafa ya da havadan gol at|ヘディングか空中ゴールを5回決める
+3 yankı golü at|エコーゴールを3回決める
+topaç sana katılsın|Topaçを仲間にする
+4 ayrı karakterle maç kazan|4キャラで1勝ずつする
+kupa koşusu'nu kazan|カップ戦で優勝する
+{} · {}/{}|{0} · {1}/{2}
+topaç'a git|Topaçのところへ
+maça başla|試合を始める
+şapka|帽子
+şapkasız|帽子なし
+kasket|制帽
+bere|ニット帽
+hasır|麦わら帽子
+gözlük|ゴーグル
+kulenin kasketini aldı|管制塔の制帽をもらった
+kulenin beresini aldı|管制塔のニット帽をもらった
+kulenin hasır şapkasını aldı|管制塔の麦わら帽子をもらった
+kulenin gözlüğünü aldı|管制塔のゴーグルをもらった
+başın açık kalır.|頭の上はからっぽ。
+bulut kulesi 15 maç seni izleyince kendi kasketini verir. yalnız görünüştür.|雲の管制塔があなたの試合を15回見ると、自分の制帽をくれます。見た目だけです。
+kule başı üşüyünce bere takar. altı maç sonra o da senin. yalnız görünüştür.|頭が寒い管制塔はニット帽をかぶります。6試合後には、それもあなたのもの。見た目だけです。
+kulenin yazlığı. bereden altı maç sonra gelir. yalnız görünüştür.|管制塔の夏用。ニット帽の6試合後にもらえます。見た目だけです。
+kulenin gençlik hatırası. en son bunu verir. yalnız görünüştür.|管制塔の若いころの思い出。最後にくれるのがこれ。見た目だけです。
+kule sana verdi: {}!|管制塔からのプレゼント：{0}！
+başına da taktı. dolap'tan çıkarabilirsin.|もう頭にのせてくれました。ロッカーで外せます。
+{} maç|{0}試合
+sırada|順番待ち
+kule bunu {} maç sonra verir. kaybetsen de sayılır.|あと{0}試合で管制塔がくれます。負けても数えます。
+kule şapkalarını sırayla verir. önce bir öncekini al.|管制塔の帽子は順番にもらえます。先に1つ前の帽子をもらおう。
+{}, şapkam sende dursun. Bana kimse bakmıyor zaten.|{0}、この帽子は預けておく。どうせ誰も塔など見ていない。
+Al, tak. Resmî görev sayılmaz.|ほら、かぶれ。これは公務外だ。
+Bunu kaybettim diye yazacağım. Sen de duymadın.|紛失届を出しておく。君は何も聞いていない。
+Başım üşüyor. Pişman değilim.|頭が寒い。後悔はしていない。
+Şapkam sana yakışmış. Kayda geçirmiyorum.|私の帽子、似合うな。今のは記録しない。
+üç kez zıplar|3段ジャンプ
+havada süzülür|空中でふわふわ
+lazer şut atar|レーザーシュート
+sert topu sektirir|強いボールをはね返す
+topu kollarında taşır|ボールをかかえて運ぶ
+topu ateşe verir|ボールに火をつける
+kayarken topu savurur|すべりながらはじく
+topu yörüngeye alır|ボールがまわりを回る
+kanat!|つばさ！
+üçüncü zıplayış yalnız pırpır'da|3段ジャンプはPırpırだけ
+nişan hazır|ロックオン
+şut'a bas: top çizgi gibi kaleye gider|いまシュート：ボールがゴールへ一直線
+lazer!|レーザー！
+lazer|レーザー
+sekti!|はね返し！
+sert gelen top daha sert döner|強いボールは、もっと強く返る
+kollarında!|キャッチ！
+top bir süre sana yapışır|ボールがしばらくくっつく
+kıvılcım!|火花！
+turbodayken dokundukça top ısınır|ターボ中にさわるとボールが熱くなる
+savurdu!|ドリフト！
+kayarken dokunduğun top fırlar|すべりながら当たるとボールが飛ぶ
+lazer golü|レーザーゴール
+sektirme golü|はね返しゴール
+savunma|守り
+hava|空中
+hız|速さ
+{}, uçuş planın yok. Yine mi?|{0}、飛行計画が出ていない。またか。
+Kuleden herkese: bu saha kapalı. Peki, bir maç.|管制塔より各局。この空域は閉鎖中。…1試合だけだぞ。
+Radarda iki kaçak görüyorum. İkisi de fularlı.|レーダーに無許可機が2機。どちらもスカーフ着用。
+{}, {} fularıyla kalkışa hazır.|{0}、{1}のスカーフ、離陸準備よし。
+{} fuları mı o? Kayda geçirmiyorum. Güzelmiş.|それは{0}のスカーフか？記録はしない。いいな、それ。
+Yasak saha, yasak top, yasak neşe. Başlayın.|閉鎖空域、違法ボール、無許可の笑顔。では、どうぞ。
+Kapatma emrini yine evde unutmuşum.|閉鎖命令書を、また家に忘れた。
+{}, pisti senin için süpürdüm. Kimseye söyleme.|{0}、滑走路は掃いておいた。誰にも言うな。
+Kuleden herkese: saha kapalı. Siz ikiniz hariç.|管制塔より各局。空域は閉鎖中。そこの2人は例外。
+{}, müfettiş sorarsa sen bir bulutsun.|{0}、検査官が来たら、君は雲だ。いいな。
+Kanatların ruhsatsız, Pırpır. Yine de yakışmış.|Pırpır、その翼は無免許だ。…似合ってはいる。
+Pofuduk, radarda bulut görünüyorsun. Bilerek mi?|Pofuduk、レーダーでは雲に見える。わざとか？
+Bipbip, telsizime karışıyorsun. Bip deme.|Bipbip、無線が混信している。ピッと言うな。
+Benekli, şapkan görüş alanımı kapatıyor.|Benekli、そのカサで前が見えない。
+Mürekkep, tutanağın üstüne leke yapmışsın. Sekiz tane.|Mürekkep、報告書にスミがついている。8か所も。
+Kıvılcım, yakıt deposundan uzak dur lütfen.|Kıvılcım、燃料タンクから離れてくれ。頼む。
+Gündüz vakti yıldız görüyorum. Yıldo, sen misin?|昼間なのに星が見える。Yıldo、君か？
+Topaç, dönmeyi bırakırsan konuşabiliriz.|Topaç、回り終わったら応答せよ。
+Frekans sessizdi. Hoş geldin, {}.|無線が静かすぎた。おかえり、{0}。
+{}! Şey, yani, kimliğini bildir. Hoş geldin.|{0}！…いや、所属を通報せよ。おかえり。
+Bunu görmedim. Görmedim dedim.|今のは見ていない。見ていないと言った。
+Panjur bozuk. Hiçbir şey göremiyorum. Hangi gol?|ブラインドが故障中。何も見えない。ゴール？何の話だ。
+Tam o anda çayıma bakıyordum. Yazık.|ちょうどお茶を見ていた。惜しいことをした。
+Radar teması kayboldu. Top ağlarda.|レーダーから機影消失。ボールはネットの中。
+İniş onaylandı. Pist: kale.|着陸を確認。滑走路は、ゴール。
+Kayda geçmeyecek ama güzeldi.|記録には残さないが、見事だった。
+İzinsiz iniş! Yumuşak iniş ama izinsiz.|無許可の着陸！なめらかだが、無許可だ。
+{}, bu bir ihlaldir. Bir daha yap.|{0}、それは違反だ。もう一度頼む。
+Alkışlayan ben değilim. Rüzgâr o.|拍手？私ではない。風だ。
+GOOOL! Yani, durum kaydedildi.|ゴォォール！…失礼。事象を記録した。
+{}, kaleyi açık unutmuşsun.|{0}、ゴールが開けっぱなしだ。
+Trafik saat on iki yönündeydi. Haber vermiştim.|12時の方向に機影あり。ちゃんと言ったぞ。
+O top benden izin almadı. İtiraz edeceğim.|あのボールに許可は出していない。抗議する。
+Sorun yok {}. Bir tur daha at.|問題ない、{0}。もう一周どうぞ。
+Pas geç! Kale müsait değil.|着陸やり直し！ゴールは使用不可。
+İniş izni reddedildi. Güzel ret.|着陸は不許可。みごとな不許可だ。
+Kapı kapalı, ışıklar sönük. Aferin.|ゲート閉鎖、消灯よし。上出来だ。
+Direk. Oraya bir engel ışığı takacağım.|ポストか。あそこに警告灯をつけておく。
+Direğe hasar tutanağı: bir adet.|ポストの損傷報告、1件。
+Yakıt az. İlk gol kazanır.|燃料わずか。先に決めたほうの勝ちだ。
+Tek inişlik yerim var. Kim geliyor?|着陸できるのは、あと1機。どっちが来る？
+Saha on saniyeye kapanıyor.|10秒後に空域を閉鎖する。
+On saniye. Bu sefer ciddiyim.|残り10秒。今度は本気だ。
+{}, park yerin hazır. En önde.|{0}、駐機場は用意してある。最前列だ。
+Uçuş planını ben yazarım. Bu seferlik.|飛行計画は私が書いておく。今回だけだぞ。
+Rapora 'olağan gün' yazıyorum. Tebrikler.|報告書には「異常なし」と書く。おめでとう。
+Fotoğrafını kuleye astım. Arananlar panosuna yani.|君の写真を塔にはった。…指名手配の掲示板だが。
+Hava kötüydü. Raporda öyle yazacak.|天気が悪かった。報告書にはそう書く。
+Kalkış sıranda bir numarasın.|離陸の順番、君が1番だ。
+Pisti kapatmadım. Bir maçlık yer var.|滑走路はまだ閉めていない。あと1試合分ある。
+{}, beni duyuyorsan kanat salla.|{0}、聞こえたら翼を振れ。
+Hareketsiz cisim. Süs mü bu?|動かない物体を発見。…置き物か？
+Anlaşıldı {}, kanat salladığını gördüm.|了解、{0}。翼を振るのを確認した。
+Selam alındı. Bu aramızda kalsın.|あいさつ受信。ここだけの話だぞ。
+kule anonsu|管制塔の無線
+bulut kulesi maçı telsizden izler. kapatınca yalnız sözleri susar, ışığı yanar.|雲の管制塔が無線で試合を見守ります。オフにするとセリフだけ消えて、明かりは残ります。
+{} fuları|{0}のスカーフ
+25 gol attı|25ゴール達成
+5 havadan gol attı|空中ゴール5回達成
+3 yankı golü attı|エコーゴール3回達成
+topaç'ı yanına aldı|Topaçを仲間にした
+4 karakterle kazandı|4キャラで勝利
+kupa koşusu'nu kazandı|カップ戦で優勝
+{}'a tüy · bot maçlarında · {}/{}|{0}に羽 · ボット戦で · {1}/{2}
+yeni fular: {}!|新しいスカーフ：{0}！
+dolap'tan takabilirsin.|ロッカーでつけられます。
+{} ustalığı {}!|{0}の熟練度 {1}！
+ayağının çevresine yeni bir boncuk takıldı.|足もとの輪に新しいビーズが1つ増えました。
+ustalık {}|熟練度 {0}
+sonraki boncuğa {} puan.|次のビーズまであと{0}点。
+maç, gol ve galibiyet 1'er puan.|1試合、1ゴール、1勝ごとに1点。
+bütün boncuklar senin.|ビーズは全部そろいました。
+köstebek sahaya katıldı!|モグラが参戦！
+dolap'tan seçebilirsin: turbo'da yerin altına dalar.|ロッカーで選べます。ターボで地面にもぐります。
+kenardaki köstebek gollerini sayıyor: {}/{}|コート横のモグラがゴールを数えています：{0}/{1}
+{} golde sahaya katılacak.|{0}ゴールで参戦します。
+{}/{} gol|{0}/{1} ゴール
+saha kenarındaki köstebek attığın golleri sayıyor: {} golde sana katılır. şimdi {}/{}.|コート横のモグラがあなたのゴールを数えています。{0}ゴールで仲間になります。いま{1}/{2}。
+köstebek|モグラ
+＋ turbo'da yerin altına dalar, çıkınca topu fırlatır. － havada çaresizdir.|＋ ターボで地面にもぐり、出てくるときにボールを打ち上げる。 － 空中では何もできない。
+yerin altından gider|地面の下を進む
+köstebek!|モグラ！
+yerin altından çıkıp topu kaldırdı|地面から飛び出してボールを上げた
+Çinilerin ve gök mühürlerin birikiyor: menüde BUGÜN'e dokun.|タイルとそらスタンプがたまっています。メニューの「今日」をタップ。
+Buz böyle kırılır: ne kadar hızlı basarsan o kadar çabuk.|氷はこうやって割ります。速く連打するほど、早く出られます。
+dil indiriliyor…|言語データを取得中…
+dil indirilemedi. internetini kontrol edip tekrar dene.|言語データを取得できませんでした。ネット接続を確認して、もう一度お試しください。
+tüylü yelken|羽のヨット
+tüylü fener|羽のランタン
+tüylü uçurtma|羽のカイト
+tüylü çark|羽の歯車
+tüylü tekir|羽のトラネコ
+tüylü davul|羽のタイコ
+tüylü pusula|羽のコンパス
+zümrüt yelken|エメラルドのヨット
+zümrüt fener|エメラルドのランタン
+zümrüt uçurtma|エメラルドのカイト
+zümrüt çark|エメラルドの歯車
+zümrüt tekir|エメラルドのトラネコ
+zümrüt davul|エメラルドのタイコ
+zümrüt pusula|エメラルドのコンパス
+dev 0|巨大ゴール 0
+dev 1|巨大ゴール 1
+dev 2|巨大ゴール 2
+dev 3|巨大ゴール 3
+dev 4|巨大ゴール 4
+dev 5|巨大ゴール 5
+uzun pas yelken|ロングパスのヨット
+uzun pas fener|ロングパスのランタン
+uzun pas uçurtma|ロングパスのカイト
+uzun pas çark|ロングパスの歯車
+uzun pas tekir|ロングパスのトラネコ
+uzun pas davul|ロングパスのタイコ
+uzun pas pusula|ロングパスのコンパス
+demir eldiven yelken|鉄のヨット
+demir eldiven fener|鉄のランタン
+demir eldiven uçurtma|鉄のカイト
+demir eldiven çark|鉄の歯車
+demir eldiven tekir|鉄のトラネコ
+demir eldiven davul|鉄のタイコ
+demir eldiven pusula|鉄のコンパス
+zıpzıp yelken|ぴょんぴょんヨット
+zıpzıp fener|ぴょんぴょんランタン
+zıpzıp uçurtma|ぴょんぴょんカイト
+zıpzıp çark|ぴょんぴょん歯車
+zıpzıp tekir|ぴょんぴょんトラネコ
+zıpzıp davul|ぴょんぴょんタイコ
+zıpzıp pusula|ぴょんぴょんコンパス
+kıvrak yelken|すばしっこいヨット
+kıvrak fener|すばしっこいランタン
+kıvrak uçurtma|すばしっこいカイト
+kıvrak çark|すばしっこい歯車
+kıvrak tekir|すばしっこいトラネコ
+kıvrak davul|すばしっこいタイコ
+kıvrak pusula|すばしっこいコンパス
+sabırlı yelken|がまん強いヨット
+sabırlı fener|がまん強いランタン
+sabırlı uçurtma|がまん強いカイト
+sabırlı çark|がまん強い歯車
+sabırlı tekir|がまん強いトラネコ
+sabırlı davul|がまん強いタイコ
+sabırlı pusula|がまん強いコンパス
+şimşek yelken|いなずまのヨット
+şimşek fener|いなずまのランタン
+şimşek uçurtma|いなずまのカイト
+şimşek çark|いなずまの歯車
+şimşek tekir|いなずまのトラネコ
+şimşek davul|いなずまのタイコ
+şimşek pusula|いなずまのコンパス
+kaptan yelken|キャプテンヨット
+kaptan fener|キャプテンランタン
+kaptan uçurtma|キャプテンカイト
+kaptan çark|キャプテン歯車
+kaptan tekir|キャプテントラネコ
+kaptan davul|キャプテンタイコ
+kaptan pusula|キャプテンコンパス
+sessiz yelken|無口なヨット
+sessiz fener|無口なランタン
+sessiz uçurtma|無口なカイト
+sessiz çark|無口な歯車
+sessiz tekir|無口なトラネコ
+sessiz davul|無口なタイコ
+sessiz pusula|無口なコンパス
+perende yelken|宙返りのヨット
+perende fener|宙返りのランタン
+perende uçurtma|宙返りのカイト
+perende çark|宙返りの歯車
+perende tekir|宙返りのトラネコ
+perende davul|宙返りのタイコ
+perende pusula|宙返りのコンパス
+{} (rakip)|{0} (相手)
+yeni: topaç|新キャラ：Topaç
+rövanş istendi|再戦を申しこみました
+rakibin de rövanş'a basarsa başlar|相手も「再戦」を押すとはじまります
+rakibin rövanş istiyor|相手が再戦を希望しています
+sen de rövanş'a basarsan başlar|「再戦」を押すとはじまります
+⚙ işaretli oyuncuyu bilgisayar oynatır|⚙マークの選手はコンピューターが動かします
+rakip aranıyor… {} sn · rakip gelmezse ⚙ işaretli bir oyuncu katılır|相手をさがしています…{0}秒 · だれも来なければ⚙の選手が入ります
+rövanş: ikiniz de basarsanız aynı rakiple yeni maç.|再戦：ふたりとも押すと、同じ相手ともう1試合。
+maç kapandı.|試合は終了しました。
+rakip aranıyor… {} sn|相手をさがしています…{0}秒
+{} dondu|{0}がカチコチ
+biri odaya girdi|だれかが部屋に入りました
+{} · {} km/sa|{0} · 時速{1}km
+@{} dokunuş|{0}のタッチ
+@{} {} · {} {} dokunuş|{0} {1} · {2} {3} タッチ
+1. oyuncu {} · 2. oyuncu {} dokunuş|1P: {0} · 2P: {1} タッチ
+1. oyuncu {} · {} {} dokunuş|1P: {0} · {1} {2} タッチ
+{} {} · 2. oyuncu {} dokunuş|{0} {1} · 2P: {2} タッチ
+arkadaşın cloud outlaws içinde çevrimiçi › koda katıl'a bu kodu yazsın|友だちにCloud Outlawsの「オンライン › コードで参加」でこのコードを入力してもらおう
+yeni karakter: {}|新キャラ：{0}
+yeni gökyüzü: {}|新しい空：{0}
+yıldız tozu|星くず
+final|決勝
+2 bot|ボット2体
+maç kapandı|試合は終了しました
+20 dakikada sonuç çıkmadı, maç bitirildi|20分で決着がつかず、試合を終了しました
+sunucuyla bağlantı kapandı|サーバーとの接続が終了しました
+{} + bot.|{0} + ボット。
+arkadaşlar|友だち
+arkadaşın bekleniyor… {} sn|友だちを待っています…{0}秒
+gelmezse oda kapanır|来ないと部屋は閉じます
+artık arkadaşın · çevrim içi > arkadaşlar|友だちになりました · オンライン > 友だち
+kabul|OK
+hayır|いいえ
+arkadaş ekle|友だち追加
+engelle|ブロック
+şikâyet et|通報
+istek gitti. kabul ederse arkadaş olursunuz.|申請を送りました。相手がOKすると友だちになれます。
+engellensin mi? bir daha seninle eşleşmez.|ブロックしますか？もうマッチングしなくなります。
+evet, engelle|ブロックする
+vazgeç|やめる
+engellendi. bir daha seninle eşleşmeyecek.|ブロックしました。もうマッチングしません。
+neden?|理由は？
+adı uygunsuz|不適切な名前
+oyunu bozuyor|迷惑プレイ
+başka|その他
+şikâyetin kaydedildi. istersen|通報を保存しました。よければこちらも：
+{} arkadaş olmak istiyor|{0}さんが友だちになりたいそうです
+istek gitti|申請を送りました
+istek gitmedi|申請を送れませんでした
+kabul ederse arkadaş olursunuz|相手がOKすると友だちになれます
+oyuna girince görecek|相手がゲームを開くと表示されます
+bu rakibin süresi doldu|対戦から24時間がたちました
+arkadaşın şu an menüde değil|友だちはいまメニューにいません
+oyunu açınca yeniden dene|相手がゲームを開いたらもう一度
+{} seni maça çağırıyor|{0}さんから対戦のおさそいです
+gel|遊ぶ
+şimdi değil|あとで
+{} şimdi gelemiyor|{0}さんはいま来られません
+henüz arkadaşın yok. hızlı maçtan sonra rakibinin yanındaki "arkadaş ekle"ye bas; o da kabul ederse burada görünür.|まだ友だちがいません。クイック対戦のあと、相手の横の「友だち追加」を押そう。OKしてもらえたら、ここに出ます。
+oyunda|オンライン
+çevrim dışı|オフライン
+çağır|さそう
+çağrılıyor…|さそっています…
+sil|削除
+son rakipler (24 saat)|最近の相手（24時間）
+bağlantı yok|接続がありません
+biraz sonra yeniden dene|少したってからもう一度
+listen bu telefonda durur. arkadaşını çağırabilmen için o da oyunu açmış ve menüde olmalı.|リストはこのスマホに保存されます。友だちをさそえるのは、相手がゲームを開いてメニューにいるときです。
+bağlantı koptu · yeniden bağlanıyor {} · bu arada yerine bot oynuyor|接続が切れました · 再接続中 {0} · その間はボットが代わりにプレイ
+rakip attı · {}|相手のゴール · {}
+1. oyuncu attı|1Pのゴール
+2. oyuncu attı|2Pのゴール
+{} · havadan gol|{} · 空中ゴール
+günün vuruşu: {} hak · pano {}/{}|今日のシュート：あと{0}回 · タイル画 {1}/{2}
+odayı kuran oyundan çıktı · dönmesini bekliyoruz ({} sn)|ホストがゲームから出ました · 戻るのを待っています（{0}秒）
+odayı kuran döndü|ホストが戻りました
+hazır ol · {} saniye sonra sürüyor|もうすぐ再開します · あと{0}秒
+odayı kuran {} saniyede oyuna dönmedi, maç bitti.|ホストが{0}秒以内に戻らなかったので、試合は終了しました。
+odayı kuran {} saniyede oyuna dönmedi, oda kapandı.|ホストが{0}秒以内に戻らなかったので、部屋は閉じました。
+odayı kuran {} saniyede oyuna dönmedi.|ホストは{0}秒以内に戻りませんでした。
+odayı kuran {} saniyelik bekleme hakkını doldurdu, maç bitti.|ホストがポーズ時間{0}秒を使いきったので、試合は終了しました。
+odayı kuran {} saniyelik bekleme hakkını doldurdu, oda kapandı.|ホストがポーズ時間{0}秒を使いきったので、部屋は閉じました。
+odayı kuran {} saniyelik bekleme hakkını doldurdu.|ホストはポーズ時間{0}秒を使いきりました。
+odayı kuran {} saniyede oyuna dönmedi: galibiyet senin.|ホストが{0}秒以内に戻らなかったので、あなたの勝ちです。
+odayı kuran {} saniyelik bekleme hakkını doldurdu: galibiyet senin.|ホストがポーズ時間{0}秒を使いきったので、あなたの勝ちです。
++{} ✦ yıldız tozu · maç erken bittiği için oynanan süre kadar|星くず +{0} ✦ · 試合が早く終わったので、プレイした時間の分だけ
+maça döndün|試合に戻りました
+hazır ol · {} saniye sonra sürüyor · kalan bekleme hakkın {} sn|もうすぐ再開します · あと{0}秒 · 残りのポーズ時間：{1}秒
+maç bitti: {} saniyelik bekleme hakkın doldu.|試合終了：ポーズ時間{0}秒を使いきりました。
+maç bitti: oyundan {} saniyeden uzun çıktın.|試合終了：{0}秒以上ゲームから出ていました。
+rakip öndeydi, galibiyet ona yazıldı.|相手がリードしていたので、相手の勝ちです。
+uygulamadan çıkarsan maç durur; kalan bekleme hakkın {} sn.|アプリから出ると試合は止まります。残りのポーズ時間：{0}秒。
+maç bitti: {} saniyelik bekleme hakkın doldu. rakip öndeydi, galibiyet ona yazıldı.|試合終了：ポーズ時間{0}秒を使いきりました。相手がリードしていたので、相手の勝ちです。
+maç bitti: oyundan {} saniyeden uzun çıktın. rakip öndeydi, galibiyet ona yazıldı.|試合終了：{0}秒以上ゲームから出ていました。相手がリードしていたので、相手の勝ちです。
+sahanı seç|コートを選ぼう
+sonra menüden değiştirebilirsin|あとでメニューから変えられます
+bir sahaya dokun, önünde büyüsün|コートをタップすると目の前で変わります
+küçük¤|小
+orta¤|中
+büyük¤|大
+hızlı, bol gol|速くてゴールたくさん
+dengeli|バランスよし
+geniş alan, büyük kale|ひろくてゴールも大きい
+saha|コート
+kale: normal|ゴール：ふつう
+kale: dev|ゴール：巨大
+dev|巨大
+arkadaşının oyunu eski sürümde, bu yüzden saha orta.|友だちのゲームが古いバージョンなので、コートは「中」になります。
+devam¤|次へ
+saha nasıldı?|コートはどうだった？
+küçüktü|小さすぎ
+tam iyi¤|ちょうどいい
+büyüktü|大きすぎ
+saha: küçük|コート：小
+saha: orta|コート：中
+saha: büyük|コート：大
+küçük saha|小さいコート
+büyük saha|大きいコート
+küçük saha, dev kale|小、巨大ゴール
+orta saha, dev kale|中、巨大ゴール
+büyük saha, dev kale|大、巨大ゴール
+küçük, dev kale|小、巨大ゴール
+orta, dev kale|中、巨大ゴール
+büyük, dev kale|大、巨大ゴール
+küçük¤.|小。
+orta¤.|中。
+büyük¤.|大。
+sıradaki maç: küçük saha. menüden değiştirebilirsin.|次の試合：小さいコート。メニューで変えられます。
+sıradaki maç: orta saha. menüden değiştirebilirsin.|次の試合：中くらいのコート。メニューで変えられます。
+sıradaki maç: büyük saha. menüden değiştirebilirsin.|次の試合：大きいコート。メニューで変えられます。
+saha: küçük. menüden değiştirebilirsin.|コート：小。メニューで変えられます。
+saha: orta. menüden değiştirebilirsin.|コート：中。メニューで変えられます。
+saha: büyük. menüden değiştirebilirsin.|コート：大。メニューで変えられます。
+zaten en büyük sahadasın. menüden değiştirebilirsin.|もういちばん大きいコートです。メニューで変えられます。
+zaten en küçük sahadasın. menüden değiştirebilirsin.|もういちばん小さいコートです。メニューで変えられます。
+kale:|ゴール:`;

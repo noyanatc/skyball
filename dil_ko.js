@@ -1376,4 +1376,46 @@ maç bitti: oyundan {} saniyeden uzun çıktın.|경기 종료: {}초 넘게 게
 rakip öndeydi, galibiyet ona yazıldı.|상대가 이기고 있어서 상대의 승리예요.
 uygulamadan çıkarsan maç durur; kalan bekleme hakkın {} sn.|앱에서 나가면 경기가 멈춰요. 남은 일시정지: {}초.
 maç bitti: {} saniyelik bekleme hakkın doldu. rakip öndeydi, galibiyet ona yazıldı.|경기 종료: 일시정지 시간 {}초를 다 썼어요. 상대가 이기고 있어서 상대의 승리예요.
-maç bitti: oyundan {} saniyeden uzun çıktın. rakip öndeydi, galibiyet ona yazıldı.|경기 종료: {}초 넘게 게임에서 나가 있었어요. 상대가 이기고 있어서 상대의 승리예요.`;
+maç bitti: oyundan {} saniyeden uzun çıktın. rakip öndeydi, galibiyet ona yazıldı.|경기 종료: {}초 넘게 게임에서 나가 있었어요. 상대가 이기고 있어서 상대의 승리예요.
+sahanı seç|경기장을 골라요
+sonra menüden değiştirebilirsin|나중에 메뉴에서 바꿀 수 있어요
+bir sahaya dokun, önünde büyüsün|경기장을 누르면 눈앞에서 바뀌어요
+küçük¤|작음
+orta¤|중간
+büyük¤|큼
+hızlı, bol gol|빠르고 골이 많아요
+dengeli|딱 적당한 크기
+geniş alan, büyük kale|넓고 골대도 커요
+saha|경기장
+kale: normal|골대: 보통
+kale: dev|골대: 거대
+dev|거대
+arkadaşının oyunu eski sürümde, bu yüzden saha orta.|친구의 게임이 옛 버전이라 경기장은 중간 크기예요.
+devam¤|계속
+saha nasıldı?|경기장은 어땠어요?
+küçüktü|너무 작아요
+tam iyi¤|딱 좋아요
+büyüktü|너무 커요
+saha: küçük|경기장: 작음
+saha: orta|경기장: 중간
+saha: büyük|경기장: 큼
+küçük saha|작은 경기장
+büyük saha|큰 경기장
+küçük saha, dev kale|작음, 거대 골대
+orta saha, dev kale|중간, 거대 골대
+büyük saha, dev kale|큼, 거대 골대
+küçük, dev kale|작음, 거대 골대
+orta, dev kale|중간, 거대 골대
+büyük, dev kale|큼, 거대 골대
+küçük¤.|작음.
+orta¤.|중간.
+büyük¤.|큼.
+sıradaki maç: küçük saha. menüden değiştirebilirsin.|다음 경기: 작은 경기장. 메뉴에서 바꿀 수 있어요.
+sıradaki maç: orta saha. menüden değiştirebilirsin.|다음 경기: 중간 크기 경기장. 메뉴에서 바꿀 수 있어요.
+sıradaki maç: büyük saha. menüden değiştirebilirsin.|다음 경기: 큰 경기장. 메뉴에서 바꿀 수 있어요.
+saha: küçük. menüden değiştirebilirsin.|경기장: 작음. 메뉴에서 바꿀 수 있어요.
+saha: orta. menüden değiştirebilirsin.|경기장: 중간. 메뉴에서 바꿀 수 있어요.
+saha: büyük. menüden değiştirebilirsin.|경기장: 큼. 메뉴에서 바꿀 수 있어요.
+zaten en büyük sahadasın. menüden değiştirebilirsin.|이미 가장 큰 경기장이에요. 메뉴에서 바꿀 수 있어요.
+zaten en küçük sahadasın. menüden değiştirebilirsin.|이미 가장 작은 경기장이에요. 메뉴에서 바꿀 수 있어요.
+kale:|골대:`;

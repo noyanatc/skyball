@@ -1376,4 +1376,46 @@ maç bitti: oyundan {} saniyeden uzun çıktın.|Fim da partida: você ficou for
 rakip öndeydi, galibiyet ona yazıldı.|Seu rival estava na frente, então a vitória é dele.
 uygulamadan çıkarsan maç durur; kalan bekleme hakkın {} sn.|Se você sair do app, a partida pausa; pausa restante: {} s.
 maç bitti: {} saniyelik bekleme hakkın doldu. rakip öndeydi, galibiyet ona yazıldı.|Fim da partida: você usou toda a sua pausa de {} s. Seu rival estava na frente, então a vitória é dele.
-maç bitti: oyundan {} saniyeden uzun çıktın. rakip öndeydi, galibiyet ona yazıldı.|Fim da partida: você ficou fora por mais de {} s. Seu rival estava na frente, então a vitória é dele.`;
+maç bitti: oyundan {} saniyeden uzun çıktın. rakip öndeydi, galibiyet ona yazıldı.|Fim da partida: você ficou fora por mais de {} s. Seu rival estava na frente, então a vitória é dele.
+sahanı seç|Escolha seu campo
+sonra menüden değiştirebilirsin|Dá para mudar depois no menu
+bir sahaya dokun, önünde büyüsün|Toque em um campo e veja como fica
+küçük¤|Pequeno
+orta¤|Médio
+büyük¤|Grande
+hızlı, bol gol|Rápido, muitos gols
+dengeli|Equilibrado
+geniş alan, büyük kale|Mais espaço, gol grande
+saha|Campo
+kale: normal|Gol: Normal
+kale: dev|Gol: Gigante
+dev|Gigante
+arkadaşının oyunu eski sürümde, bu yüzden saha orta.|O jogo do seu amigo está em uma versão antiga, por isso o campo é médio.
+devam¤|Continuar
+saha nasıldı?|E o campo?
+küçüktü|Pequeno demais
+tam iyi¤|Na medida
+büyüktü|Grande demais
+saha: küçük|Campo: Pequeno
+saha: orta|Campo: Médio
+saha: büyük|Campo: Grande
+küçük saha|Campo pequeno
+büyük saha|Campo grande
+küçük saha, dev kale|Pequeno, gol gigante
+orta saha, dev kale|Médio, gol gigante
+büyük saha, dev kale|Grande, gol gigante
+küçük, dev kale|Pequeno, gol gigante
+orta, dev kale|Médio, gol gigante
+büyük, dev kale|Grande, gol gigante
+küçük¤.|Pequeno.
+orta¤.|Médio.
+büyük¤.|Grande.
+sıradaki maç: küçük saha. menüden değiştirebilirsin.|Próxima partida: campo pequeno. Dá para mudar no menu.
+sıradaki maç: orta saha. menüden değiştirebilirsin.|Próxima partida: campo médio. Dá para mudar no menu.
+sıradaki maç: büyük saha. menüden değiştirebilirsin.|Próxima partida: campo grande. Dá para mudar no menu.
+saha: küçük. menüden değiştirebilirsin.|Campo: Pequeno. Dá para mudar no menu.
+saha: orta. menüden değiştirebilirsin.|Campo: Médio. Dá para mudar no menu.
+saha: büyük. menüden değiştirebilirsin.|Campo: Grande. Dá para mudar no menu.
+zaten en büyük sahadasın. menüden değiştirebilirsin.|Você já está no maior campo. Dá para mudar no menu.
+zaten en küçük sahadasın. menüden değiştirebilirsin.|Você já está no menor campo. Dá para mudar no menu.
+kale:|Gol:`;

@@ -1,0 +1,504 @@
+arı 2. oyuncu. turuncu sağdaki kaleye, mavi soldakine atar|النصف الأيمن: اللاعب 2. البرتقالي يسدّد على المرمى الأيمن، والأزرق على الأيسر
+sol yarı {}. sürükle ve koş, halkanın dışına itersen turbo|النصف الأيسر: {}. اسحب لتركض، وتجاوز الحلقة للتوربو
+sağ yarı {}. turuncu sağdaki kaleye, mavi soldakine atar|النصف الأيمن: {}. البرتقالي يسدّد على المرمى الأيمن، والأزرق على الأيسر
+1. oyuncu: wasd, boşluk şut, e zıpla, sol shift turbo|اللاعب 1: WASD، المسافة للتسديد، E للقفز، Shift الأيسر للتوربو
+2. oyuncu: ok tuşları, enter şut, sağ shift zıpla, / turbo|اللاعب 2: الأسهم، Enter للتسديد، Shift الأيمن للقفز، / للتوربو
+{}: wasd, boşluk şut, e zıpla, sol shift turbo|{}: أزرار WASD، المسافة للتسديد، E للقفز، Shift الأيسر للتوربو
+{}: ok tuşları, enter şut, sağ shift zıpla, / turbo|{}: الأسهم، Enter للتسديد، Shift الأيمن للقفز، / للتوربو
+birikmiş +{} m kapı açılınca eklenir|رصيدك +{} م، يُضاف حين تُفتح البوابة
+{} kare/sn (hedef {})|{0} إطار/ث (المطلوب {1})
+odaya girdin ({}).|أنت في الغرفة ({}).
+bu senin odan ({}).|هذه غرفتك ({}).
+oda kapanmış görünüyor: "odanı yeniden aç"a basarsan arkadaşların aynı linkle girer.|يبدو أن الغرفة مغلقة: اضغط «أعد فتح غرفتك» ليدخل أصدقاؤك بالرابط نفسه.
+direğe çarptı|اصطدمت بالقائم
+dışarı çıktı|خرجت الكرة
+top yetişmedi|لم تصل الكرة
+{} kazandım|فزت {}
+{} kaybettim|خسرت {}
+birikmiş +{} m kapı açılınca eklenir.|رصيدك +{} م، يُضاف حين تُفتح البوابة.
+ses efekti: {}|المؤثرات: {}
+menüde bekliyor · birikmiş +{} m kapı açılınca eklenir.|ينتظرك في القائمة · رصيدك +{} م، يُضاف حين تُفتح البوابة.
+bu senin odan ({}). oda kapanmış görünüyor: "odanı yeniden aç"a basarsan arkadaşların aynı linkle girer.|هذه غرفتك ({}). يبدو أنها مغلقة: اضغط «أعد فتح غرفتك» ليدخل أصدقاؤك بالرابط نفسه.
+yavaş|بطيئة
+hız nasıldı?|كيف كانت السرعة؟
+hızlıydı|سريعة جدًا
+tam iyi|مناسبة تمامًا
+yavaştı|بطيئة جدًا
+zaten en yavaş hızdasın. durdur ekranından değiştirebilirsin.|أنت على أبطأ سرعة أصلًا. يمكنك تغييرها من شاشة التوقف المؤقت.
+zaten en hızlı ayardasın. durdur ekranından değiştirebilirsin.|أنت على أعلى سرعة أصلًا. يمكنك تغييرها من شاشة التوقف المؤقت.
+oyun hızı: {}. durdur ekranından değiştirebilirsin.|سرعة اللعب: {}. يمكنك تغييرها من شاشة التوقف المؤقت.
+yankı|صدى
+rüzgâr|ريح
+yankı!|صدى!
+güçlü yankı!|صدى قوي!
+büyük rüzgâr!|ريح عاتية!
+yankı golü|هدف الصدى
+yankı parçası|قطعة صدى
+güçlü yankı hazır|صدى قوي جاهز
+rüzgâr parçası|قطعة ريح
+büyük rüzgâr hazır|ريح عاتية جاهزة
+vur, sonra şut'a bir daha bas|سدّد، ثم اضغط «تسديد» مرة ثانية
+turboya başlayınca yolun açılır|يُفتح طريقك حين يبدأ التوربو
+vur, sonra şut'a bir daha bas: top baktığın yöne yeniden fırlar|سدّد، ثم اضغط «تسديد» مرة ثانية: تنطلق الكرة من جديد إلى حيث تنظر
+vur, sonra şut'a bir daha bas: rakip dokunsa da top kaleye fırlar|سدّد، ثم اضغط «تسديد» مرة ثانية: تنطلق إلى المرمى ولو لمسها الخصم
+turbo'ya iki kez bas: arkanda topu taşıyan bir yol kalır|اضغط «توربو» مرتين: تترك خلفك طريقًا يحمل الكرة
+turbo'ya iki kez bas: 6 saniye topu taşıyan yol|اضغط «توربو» مرتين: طريق يحمل الكرة 6 ثوانٍ
+rakip topa uzaktan vurdu|خصمك ضرب الكرة من بعيد
+top bu yoldan akar|الكرة تنساب على هذا الطريق
+rakibin yolu topu taşıyor|طريق الخصم يحمل الكرة
+yörünge!|مدار!
+fırlat|اقذف
+sapan golü|هدف المقلاع
+şut'a bas: top baktığın yöne fırlar|اضغط «تسديد»: تنطلق الكرة إلى حيث تنظر
+＋ hızlanınca topu yörüngeye alır, şut'la sapan gibi fırlatır. － yavaş başlar; çarpışınca dönüşü söner.|＋ حين يسرع تدور الكرة حوله، ومع «تسديد» يقذفها كالمقلاع. － بدايته بطيئة، وأي صدمة توقف دورانه.
+görev tamam|اكتملت المهمة
+şimdi sapanla gol at|الآن سجّل بالمقلاع
+şimdi topu yörüngeye al|الآن أدخل الكرة في المدار
+topaç sana katıldı!|Topaç انضم إليك!
+topaç bu sefer kazandı. ipucu: ona çarpınca dönüşü söner.|Topaç فاز هذه المرة. نصيحة: اصدمه ليتوقف دورانه.
+topaç'ı yendin!|لقد هزمت Topaç!
+sıradaki maçta onunla sen oynayacaksın.|في المباراة القادمة ستلعب بشخصيته.
+topaç artık senin!|Topaç صار لك!
+dolap'tan istediğin zaman seçebilirsin.|اختره متى شئت من الخزانة.
+topaç görevleri: yörünge {}/{} · sapan golü {}/{}|مهام Topaç، المدار: {0}/{1} · أهداف المقلاع: {2}/{3}
+adaya topaç geldi|وصل Topaç إلى الجزيرة
+(yeni karakter)|(شخصية جديدة)
+topaç ile oyna|العب بشخصية Topaç
+topaç'a karşı oyna|العب ضد Topaç
+yörünge {}/{} · sapan golü {}/{}. ikisi de bitince topaç kalıcı olarak senin olur.|المدار {0}/{1} · أهداف المقلاع {2}/{3}. أكملهما ليصبح Topaç لك إلى الأبد.
+onu bir maçta yen, sonra onunla sen oyna. hızlanınca topu etrafında döndürür; çarpınca dönüşü söner.|اهزمه في مباراة، ثم العب بشخصيته. حين يسرع يدير الكرة حوله؛ اصدمه ليتوقف دورانه.
+hızlanınca topu etrafında döndürür. çarp, dönüşü söner.|حين يسرع يدير الكرة حوله. اصدمه ليتوقف دورانه.
+görevle|بالمهام
+birlikte oyna|العبا معًا
+karşısına çık|واجهه
+sekiz yörünge ve iki sapan golüyle sana katılır.|ينضم إليك بعد 8 مدارات وهدفين بالمقلاع.
+parayla alınmaz: önce yen, sonra onunla oyna.|لا يُباع: اهزمه أولًا، ثم العب بشخصيته.
+kupa koşusu|رحلة الكأس
+koşu bekliyor|رحلتك بانتظارك
+çevik ayak|قدم خفيفة
+%6 daha hızlı koşar|تركض أسرع بنسبة 6%
+ağır vuruş|ضربة ثقيلة
+şut %30 daha sert|تسديدات أقوى بنسبة 30%
+dipsiz depo|خزان بلا قاع
+kor ayak|قدم الجمر
+şutların topu üç kat ısıtır|تسديداتك تسخّن الكرة 3 أضعاف
+hınçlı yankı|صدى غاضب
+gol yiyince bir yankı parçası|قطعة صدى كلما سُجّل عليك هدف
+cepte rüzgâr|ريح في الجيب
+her başlangıçta bir rüzgâr parçası|قطعة ريح مع كل ضربة بداية
+buz gibi gol|هدف مثلّج
+gol atınca karşı taraf 2,5 saniye donuk başlar|بعد هدفك يبدأ الخصم متجمّدًا 2.5 ثانية
+erken gol|هدف مبكر
+maça 1-0 önde başlar|تبدأ المباراة متقدمًا 1-0
+uzun büyü|مفعول أطول
+buz, kale ve mıknatıs %40 uzun sürer|الجليد والمرمى والمغناطيس أطول بنسبة 40%
+kazandın {}|فزت {}
+sıradaki rakip:|الخصم التالي:
+final:|النهائي:
+rövanşa geliyor|عاد من أجل الثأر
+bıraktığın kartlar onda:|معه البطاقات التي تركتها:
+{} bunu istiyor|{} يريد هذه
+bir kart seç, maç başlasın. rakibin istediğini almazsan o kullanır.|اختر بطاقة لتبدأ المباراة. إن تركت ما يريده خصمك، أخذه هو.
+sonra devam et|أكمل لاحقًا
+kupa senin!|الكأس لك!
+koşu bitti|انتهت الرحلة
+altı maçı da kazandın|فزت بالمباريات الست كلها
+{} maç kazandın|مباريات فزت بها: {0}
+iyi denedin|محاولة جيدة
+kartların:|بطاقاتك:
+en iyi koşun: {}/{} · kupa: {}|أفضل رحلة: {0}/{1} · الكؤوس: {2}
+yeni koşu|رحلة جديدة
+yarım kalan koşun bekliyor: maç {}/{}.|رحلتك بانتظارك: المباراة {0}/{1}.
+altı kısa maç. her galibiyette bir kart seçersin; rakibin istediği kartı bırakırsan o kullanır.|ست مباريات قصيرة. اختر بطاقة بعد كل فوز؛ وإن تركت ما يريده خصمك، أخذه هو.
+devam et|متابعة
+koşuya başla|ابدأ الرحلة
+bugün oynanan süre|مدة اللعب اليوم
+bugün oynanan maç|مباريات اليوم
+en uzun aralıksız oynama|أطول لعب بلا توقف
+1 dakikadan az|أقل من دقيقة
+{} dakika|{0} {0#دقيقة واحدة/دقيقتان/دقائق/دقيقة}
+maç {}/{} · {}|المباراة {0}/{1} · {2}
+final · {}|النهائي · {}
+fular|الوشاح
+kendi fuları|وشاحه الخاص
+fularsız|بلا وشاح
+lale|توليب
+yörünge|مدار
+kupa|كأس
+her karakterin kendi deseni var. karakter değişince fular da değişir.|لكل شخصية نقشها الخاص. غيّر الشخصية فيتغيّر الوشاح معها.
+boynun boş kalır.|رقبتك تبقى بلا وشاح.
+{}. yalnız görünüştür, güç vermez.|{}. للشكل فقط، بلا قوة إضافية.
+25 gol at|سجّل 25 هدفًا
+5 kafa ya da havadan gol at|سجّل 5 أهداف بالرأس أو على الطائر
+3 yankı golü at|سجّل 3 أهداف بالصدى
+topaç sana katılsın|اجعل Topaç ينضم إليك
+4 ayrı karakterle maç kazan|اربح مباريات بـ 4 شخصيات مختلفة
+kupa koşusu'nu kazan|فز برحلة الكأس
+{} · {}/{}|{0} · {1}/{2}
+topaç'a git|إلى Topaç
+maça başla|ابدأ مباراة
+şapka|القبعة
+şapkasız|بلا قبعة
+kasket|كاب
+bere|طاقية صوف
+hasır|قبعة قش
+gözlük|نظارة طيّار
+kulenin kasketini aldı|يلبس كاب البرج
+kulenin beresini aldı|يلبس طاقية البرج
+kulenin hasır şapkasını aldı|يلبس قبعة القش من البرج
+kulenin gözlüğünü aldı|يلبس نظارة البرج
+başın açık kalır.|لا شيء على رأسك.
+bulut kulesi 15 maç seni izleyince kendi kasketini verir. yalnız görünüştür.|بعد أن يشاهدك برج السحاب في 15 مباراة يهديك الكاب الخاص به. للشكل فقط.
+kule başı üşüyünce bere takar. altı maç sonra o da senin. yalnız görünüştür.|يبرد رأس البرج فيلبس طاقية صوف. وبعد 6 مباريات تصير لك. للشكل فقط.
+kulenin yazlığı. bereden altı maç sonra gelir. yalnız görünüştür.|قبعة البرج الصيفية. تأتي بعد الطاقية بـ 6 مباريات. للشكل فقط.
+kulenin gençlik hatırası. en son bunu verir. yalnız görünüştür.|تذكار من أيام شباب البرج. آخر هداياه. للشكل فقط.
+kule sana verdi: {}!|هدية البرج لك: {}!
+başına da taktı. dolap'tan çıkarabilirsin.|وألبسك إياها أيضًا. يمكنك خلعها من الخزانة.
+{} maç|{0} {0#مباراة واحدة/مباراتان/مباريات/مباراة}
+sırada|في الدور
+kule bunu {} maç sonra verir. kaybetsen de sayılır.|يهديك البرج هذه بعد {0} {0#مباراة واحدة/مباراتين/مباريات/مباراة}. والخسارة تُحسب أيضًا.
+kule şapkalarını sırayla verir. önce bir öncekini al.|البرج يهدي قبعاته بالترتيب. احصل على السابقة أولًا.
+{}, şapkam sende dursun. Bana kimse bakmıyor zaten.|{}، احتفظ بقبعتي. لا أحد ينظر إلى فوق أصلًا.
+Al, tak. Resmî görev sayılmaz.|خذها والبسها. هذه ليست مهمة رسمية.
+Bunu kaybettim diye yazacağım. Sen de duymadın.|سأكتب أنها ضاعت. وأنت لم تسمع شيئًا.
+Başım üşüyor. Pişman değilim.|رأسي بردان. ولست نادمًا.
+Şapkam sana yakışmış. Kayda geçirmiyorum.|قبعتي تليق بك. وهذا خارج المحضر.
+üç kez zıplar|يقفز ثلاث مرات
+havada süzülür|يطفو في الهواء
+lazer şut atar|يسدّد بالليزر
+sert topu sektirir|يرد الكرات القوية
+topu kollarında taşır|يحمل الكرة بين أذرعه
+topu ateşe verir|يشعل الكرة
+kayarken topu savurur|ينزلق ويقذف الكرة
+topu yörüngeye alır|يدير الكرة حوله
+kanat!|أجنحة!
+üçüncü zıplayış yalnız pırpır'da|القفزة الثالثة لا يملكها إلا Pırpır
+nişan hazır|التصويب جاهز
+şut'a bas: top çizgi gibi kaleye gider|اضغط «تسديد»: تنطلق الكرة كالسهم إلى المرمى
+lazer!|ليزر!
+lazer|ليزر
+sekti!|ارتدّت!
+sert gelen top daha sert döner|الكرات القوية ترتد أقوى
+kollarında!|أمسكتها!
+top bir süre sana yapışır|الكرة تلتصق بك لبعض الوقت
+kıvılcım!|شرر!
+turbodayken dokundukça top ısınır|المس الكرة بالتوربو لتسخن
+savurdu!|طارت!
+kayarken dokunduğun top fırlar|المس الكرة وأنت تنزلق فتنطلق
+lazer golü|هدف بالليزر
+sektirme golü|هدف بالارتداد
+savunma|الدفاع
+hava|الهواء
+hız|السرعة
+{}, uçuş planın yok. Yine mi?|{}، لا خطة طيران لك عندي. من جديد؟
+Kuleden herkese: bu saha kapalı. Peki, bir maç.|من البرج إلى الجميع: الأجواء مغلقة. طيب، مباراة واحدة.
+Radarda iki kaçak görüyorum. İkisi de fularlı.|هاربان على الرادار. وكلاهما بوشاح.
+{}, {} fularıyla kalkışa hazır.|{0} بوشاح «{1}»، جاهز للإقلاع.
+{} fuları mı o? Kayda geçirmiyorum. Güzelmiş.|أهذا وشاح «{}»؟ خارج المحضر: جميل.
+Yasak saha, yasak top, yasak neşe. Başlayın.|أجواء مغلقة، كرة ممنوعة، وفرحة بلا تصريح. ابدؤوا.
+Kapatma emrini yine evde unutmuşum.|نسيت أمر الإغلاق في البيت. كالعادة.
+{}, pisti senin için süpürdüm. Kimseye söyleme.|{}، كنست المدرج من أجلك. لا تخبر أحدًا.
+Kuleden herkese: saha kapalı. Siz ikiniz hariç.|من البرج إلى الجميع: الأجواء مغلقة. ما عداكما.
+{}, müfettiş sorarsa sen bir bulutsun.|{}، إن سألك المفتش فأنت سحابة.
+Kanatların ruhsatsız, Pırpır. Yine de yakışmış.|جناحاك بلا ترخيص، لكنهما يليقان بك يا Pırpır.
+Pofuduk, radarda bulut görünüyorsun. Bilerek mi?|Pofuduk، تظهر على راداري كأنك غيمة. عن قصد؟
+Bipbip, telsizime karışıyorsun. Bip deme.|Bipbip، أنت على ترددي. كفى صفيرًا.
+Benekli, şapkan görüş alanımı kapatıyor.|Benekli، قبعتك تحجب عني الرؤية.
+Mürekkep, tutanağın üstüne leke yapmışsın. Sekiz tane.|Mürekkep، لطّخت محضري بالحبر. ثماني بقع.
+Kıvılcım, yakıt deposundan uzak dur lütfen.|Kıvılcım، ابتعد عن خزان الوقود من فضلك.
+Gündüz vakti yıldız görüyorum. Yıldo, sen misin?|أرى نجمة في عزّ الظهر. أهذا أنت يا Yıldo؟
+Topaç, dönmeyi bırakırsan konuşabiliriz.|Topaç، نتكلم حين تكفّ عن الدوران.
+Frekans sessizdi. Hoş geldin, {}.|كان التردد هادئًا. أهلًا بعودتك يا {}.
+{}! Şey, yani, kimliğini bildir. Hoş geldin.|{}! أقصد… عرّف بنفسك. أهلًا بعودتك.
+Bunu görmedim. Görmedim dedim.|لم أرَ شيئًا. قلت لكم لم أرَ شيئًا.
+Panjur bozuk. Hiçbir şey göremiyorum. Hangi gol?|الستارة عالقة ولا أرى شيئًا. أي هدف؟
+Tam o anda çayıma bakıyordum. Yazık.|كنت أنظر إلى كوب الشاي. يا خسارة.
+Radar teması kayboldu. Top ağlarda.|فُقد الاتصال الراداري. الكرة في الشباك.
+İniş onaylandı. Pist: kale.|تأكد الهبوط. المدرج: المرمى.
+Kayda geçmeyecek ama güzeldi.|خارج المحضر: كان جميلًا.
+İzinsiz iniş! Yumuşak iniş ama izinsiz.|هبوط بلا تصريح! ناعم، لكن بلا تصريح.
+{}, bu bir ihlaldir. Bir daha yap.|{}، هذه مخالفة. كرّرها.
+Alkışlayan ben değilim. Rüzgâr o.|لست أنا من يصفّق. إنها الريح.
+GOOOL! Yani, durum kaydedildi.|جوووول! أقصد، سُجّلت الواقعة.
+{}, kaleyi açık unutmuşsun.|{}، نسيت باب المرمى مفتوحًا.
+Trafik saat on iki yönündeydi. Haber vermiştim.|حركة جوية عند الساعة 12. وقد نبّهتك.
+O top benden izin almadı. İtiraz edeceğim.|تلك الكرة لم تأخذ إذنًا مني. سأعترض.
+Sorun yok {}. Bir tur daha at.|لا بأس يا {}. خذ دورة أخرى.
+Pas geç! Kale müsait değil.|ألغِ الهبوط! المرمى غير متاح.
+İniş izni reddedildi. Güzel ret.|رُفض إذن الهبوط. رفض جميل.
+Kapı kapalı, ışıklar sönük. Aferin.|البوابة مغلقة والأنوار مطفأة. أحسنت.
+Direk. Oraya bir engel ışığı takacağım.|القائم! سأركّب عليه ضوء تحذير.
+Direğe hasar tutanağı: bir adet.|محضر أضرار في القائم: العدد واحد.
+Yakıt az. İlk gol kazanır.|الوقود قليل. أول هدف يفوز.
+Tek inişlik yerim var. Kim geliyor?|عندي مكان لهبوط واحد. من القادم؟
+Saha on saniyeye kapanıyor.|سأغلق الأجواء بعد 10 ثوانٍ.
+On saniye. Bu sefer ciddiyim.|عشر ثوانٍ. هذه المرة أنا جاد.
+{}, park yerin hazır. En önde.|{}، موقفك جاهز. في الصف الأول.
+Uçuş planını ben yazarım. Bu seferlik.|سأكتب خطة طيرانك بنفسي. هذه المرة فقط.
+Rapora 'olağan gün' yazıyorum. Tebrikler.|كتبت في التقرير: «يوم عادي». مبروك.
+Fotoğrafını kuleye astım. Arananlar panosuna yani.|علّقت صورتك في البرج. أقصد على لوحة المطلوبين.
+Hava kötüydü. Raporda öyle yazacak.|كان الطقس سيئًا. هكذا سيقول التقرير.
+Kalkış sıranda bir numarasın.|أنت رقم واحد للإقلاع.
+Pisti kapatmadım. Bir maçlık yer var.|لم أغلق المدرج بعد. فيه متسع لمباراة أخرى.
+{}, beni duyuyorsan kanat salla.|{}، إن كنت تسمعني فهزّ جناحيك.
+Hareketsiz cisim. Süs mü bu?|جسم ثابت. أهو للزينة؟
+Anlaşıldı {}, kanat salladığını gördüm.|عُلِم يا {}. رأيتك تهزّ جناحيك.
+Selam alındı. Bu aramızda kalsın.|وصلت التحية. لتبقَ بيننا.
+kule anonsu|راديو البرج
+bulut kulesi maçı telsizden izler. kapatınca yalnız sözleri susar, ışığı yanar.|برج السحاب يتابع المباراة عبر الراديو. الإيقاف يُسكت كلامه فقط، أما ضوؤه فيبقى.
+{} fuları|وشاح «{}»
+25 gol attı|صاحب 25 هدفًا
+5 havadan gol attı|صاحب 5 أهداف على الطائر
+3 yankı golü attı|صاحب 3 أهداف بالصدى
+topaç'ı yanına aldı|انضم إليه Topaç
+4 karakterle kazandı|ربح مباريات بـ 4 شخصيات
+kupa koşusu'nu kazandı|فاز برحلة الكأس
+{}'a tüy · bot maçlarında · {}/{}|ريشة لـ {0} · في مباريات البوتات · {1}/{2}
+yeni fular: {}!|وشاح جديد: {}!
+dolap'tan takabilirsin.|البسه من الخزانة.
+{} ustalığı {}!|إتقان {1} مع {0}!
+ayağının çevresine yeni bir boncuk takıldı.|انضمت خرزة جديدة إلى الحلقة عند قدميك.
+ustalık {}|الإتقان {}
+sonraki boncuğa {} puan.|بقي {0} {0#نقطة واحدة/نقطتان/نقاط/نقطة} للخرزة التالية.
+maç, gol ve galibiyet 1'er puan.|نقطة لكل مباراة، ونقطة لكل هدف، ونقطة لكل فوز.
+bütün boncuklar senin.|كل الخرزات لك.
+köstebek sahaya katıldı!|الخُلد دخل الملعب!
+dolap'tan seçebilirsin: turbo'da yerin altına dalar.|اختره من الخزانة: مع «توربو» يغوص تحت الأرض.
+kenardaki köstebek gollerini sayıyor: {}/{}|الخُلد بجانب الملعب يعدّ أهدافك: {0}/{1}
+{} golde sahaya katılacak.|ينزل إلى الملعب عند {0} {0#هدف واحد/هدفين/أهداف/هدفًا}.
+{}/{} gol|{0}/{1} {1#هدف/هدف/أهداف/هدفًا}
+saha kenarındaki köstebek attığın golleri sayıyor: {} golde sana katılır. şimdi {}/{}.|الخُلد بجانب الملعب يعدّ أهدافك: ينضم إليك عند {0} {0#هدف واحد/هدفين/أهداف/هدفًا}. الآن {1}/{2}.
+köstebek|الخُلد
+＋ turbo'da yerin altına dalar, çıkınca topu fırlatır. － havada çaresizdir.|＋ مع «توربو» يغوص تحت الأرض، ويقذف الكرة عند خروجه. － عاجز في الهواء.
+yerin altından gider|يسير تحت الأرض
+köstebek!|الخُلد!
+yerin altından çıkıp topu kaldırdı|خرج من تحت الأرض ورفع الكرة
+Çinilerin ve gök mühürlerin birikiyor: menüde BUGÜN'e dokun.|بلاطاتك وأختام السماء تتجمع: اضغط «اليوم» في القائمة.
+Buz böyle kırılır: ne kadar hızlı basarsan o kadar çabuk.|هكذا يُكسر الجليد: كلما ضغطت أسرع تحررت أسرع.
+dil indiriliyor…|جارٍ تنزيل اللغة…
+dil indirilemedi. internetini kontrol edip tekrar dene.|تعذّر تنزيل اللغة. تحقق من الإنترنت وحاول مجددًا.
+tüylü yelken|شراع الريش
+tüylü fener|فانوس الريش
+tüylü uçurtma|طيّارة الريش
+tüylü çark|عجلة الريش
+tüylü tekir|هرّ الريش
+tüylü davul|طبل الريش
+tüylü pusula|بوصلة الريش
+zümrüt yelken|شراع الزمرد
+zümrüt fener|فانوس الزمرد
+zümrüt uçurtma|طيّارة الزمرد
+zümrüt çark|عجلة الزمرد
+zümrüt tekir|هرّ الزمرد
+zümrüt davul|طبل الزمرد
+zümrüt pusula|بوصلة الزمرد
+dev 0|مرمى عملاق 0
+dev 1|مرمى عملاق 1
+dev 2|مرمى عملاق 2
+dev 3|مرمى عملاق 3
+dev 4|مرمى عملاق 4
+dev 5|مرمى عملاق 5
+uzun pas yelken|شراع التمريرة الطويلة
+uzun pas fener|فانوس التمريرة الطويلة
+uzun pas uçurtma|طيّارة التمريرة الطويلة
+uzun pas çark|عجلة التمريرة الطويلة
+uzun pas tekir|هرّ التمريرة الطويلة
+uzun pas davul|طبل التمريرة الطويلة
+uzun pas pusula|بوصلة التمريرة الطويلة
+demir eldiven yelken|شراع الحديد
+demir eldiven fener|فانوس الحديد
+demir eldiven uçurtma|طيّارة الحديد
+demir eldiven çark|عجلة الحديد
+demir eldiven tekir|هرّ الحديد
+demir eldiven davul|طبل الحديد
+demir eldiven pusula|بوصلة الحديد
+zıpzıp yelken|شراع القفز
+zıpzıp fener|فانوس القفز
+zıpzıp uçurtma|طيّارة القفز
+zıpzıp çark|عجلة القفز
+zıpzıp tekir|هرّ القفز
+zıpzıp davul|طبل القفز
+zıpzıp pusula|بوصلة القفز
+kıvrak yelken|شراع الرشاقة
+kıvrak fener|فانوس الرشاقة
+kıvrak uçurtma|طيّارة الرشاقة
+kıvrak çark|عجلة الرشاقة
+kıvrak tekir|هرّ الرشاقة
+kıvrak davul|طبل الرشاقة
+kıvrak pusula|بوصلة الرشاقة
+sabırlı yelken|شراع الصبر
+sabırlı fener|فانوس الصبر
+sabırlı uçurtma|طيّارة الصبر
+sabırlı çark|عجلة الصبر
+sabırlı tekir|هرّ الصبر
+sabırlı davul|طبل الصبر
+sabırlı pusula|بوصلة الصبر
+şimşek yelken|شراع البرق
+şimşek fener|فانوس البرق
+şimşek uçurtma|طيّارة البرق
+şimşek çark|عجلة البرق
+şimşek tekir|هرّ البرق
+şimşek davul|طبل البرق
+şimşek pusula|بوصلة البرق
+kaptan yelken|كابتن شراع
+kaptan fener|كابتن فانوس
+kaptan uçurtma|كابتن طيّارة
+kaptan çark|كابتن عجلة
+kaptan tekir|كابتن هرّ
+kaptan davul|كابتن طبل
+kaptan pusula|كابتن بوصلة
+sessiz yelken|شراع الصمت
+sessiz fener|فانوس الصمت
+sessiz uçurtma|طيّارة الصمت
+sessiz çark|عجلة الصمت
+sessiz tekir|هرّ الصمت
+sessiz davul|طبل الصمت
+sessiz pusula|بوصلة الصمت
+perende yelken|شراع الشقلبة
+perende fener|فانوس الشقلبة
+perende uçurtma|طيّارة الشقلبة
+perende çark|عجلة الشقلبة
+perende tekir|هرّ الشقلبة
+perende davul|طبل الشقلبة
+perende pusula|بوصلة الشقلبة
+{} (rakip)|{} (الخصم)
+şut¤|التسديدات
+normal¤|عادي
+· yeni¤|· جديدة
+rövanş istendi|طلبت مباراة أخرى
+rakibin de rövanş'a basarsa başlar|تبدأ عندما يضغط خصمك أيضًا على «مباراة أخرى»
+rakibin rövanş istiyor|خصمك يريد مباراة أخرى
+sen de rövanş'a basarsan başlar|اضغط «مباراة أخرى» لتبدأ
+⚙ işaretli oyuncuyu bilgisayar oynatır|اللاعبون ذوو العلامة ⚙ يلعب عنهم الكمبيوتر
+rakip aranıyor… {} sn · rakip gelmezse ⚙ işaretli bir oyuncu katılır|جارٍ البحث عن خصم… {} ث · إن لم يأتِ أحد ينضم لاعب بعلامة ⚙
+rövanş: ikiniz de basarsanız aynı rakiple yeni maç.|مباراة أخرى: إن ضغطتما كلاكما تبدأ مباراة جديدة مع الخصم نفسه.
+maç kapandı.|أُغلقت المباراة.
+rakip aranıyor… {} sn|جارٍ البحث عن خصم… {} ث
+{} dondu|{} تجمّد
+biri odaya girdi|دخل أحدهم الغرفة
+{} · {} km/sa|{} · {} كم/س
+@{} dokunuş|لمسات {}
+@{} {} · {} {} dokunuş|{0} {1} · {2} {3} {3#لمسة واحدة/لمستان/لمسات/لمسة}
+1. oyuncu {} · 2. oyuncu {} dokunuş|اللاعب 1: {0} · اللاعب 2: {1} {1#لمسة واحدة/لمستان/لمسات/لمسة}
+1. oyuncu {} · {} {} dokunuş|اللاعب 1: {0} · {1} {2} {2#لمسة واحدة/لمستان/لمسات/لمسة}
+{} {} · 2. oyuncu {} dokunuş|{0} {1} · اللاعب 2: {2} {2#لمسة واحدة/لمستان/لمسات/لمسة}
+arkadaşın cloud outlaws içinde çevrimiçi › koda katıl'a bu kodu yazsın|يكتب صديقك هذا الرمز في Cloud Outlaws: أونلاين › انضم برمز
+yeni karakter: {}|شخصية جديدة: {}
+yeni gökyüzü: {}|سماء جديدة: {}
+yıldız tozu|غبار النجوم
+final|النهائي
+2 bot|بوتان
+maç kapandı|أُغلقت المباراة
+20 dakikada sonuç çıkmadı, maç bitirildi|لا نتيجة خلال 20 دقيقة، فأُنهيت المباراة
+sunucuyla bağlantı kapandı|أُغلق الاتصال بالخادم
+{} + bot.|{} + بوت.
+arkadaşlar|الأصدقاء
+arkadaşın bekleniyor… {} sn|ننتظر صديقك… {} ث
+gelmezse oda kapanır|إن لم يأتِ تُغلق الغرفة
+artık arkadaşın · çevrim içi > arkadaşlar|صرتما صديقين · أونلاين > الأصدقاء
+kabul|قبول
+hayır|لا
+arkadaş ekle|إضافة صديق
+engelle|حظر
+şikâyet et|إبلاغ
+istek gitti. kabul ederse arkadaş olursunuz.|أُرسل الطلب. إذا قُبل تصبحان صديقين.
+engellensin mi? bir daha seninle eşleşmez.|تريد الحظر؟ لن تلتقيا في مباراة بعد الآن.
+evet, engelle|نعم، حظر
+vazgeç|إلغاء
+engellendi. bir daha seninle eşleşmeyecek.|تم الحظر. لن تلتقيا في مباراة بعد الآن.
+neden?|لماذا؟
+adı uygunsuz|اسم غير لائق
+oyunu bozuyor|يفسد اللعب
+başka|سبب آخر
+şikâyetin kaydedildi. istersen|حُفظ بلاغك. يمكنك أيضًا اختيار
+{} arkadaş olmak istiyor|طلب صداقة من {}
+istek gitti|أُرسل الطلب
+istek gitmedi|لم يُرسل الطلب
+kabul ederse arkadaş olursunuz|إذا قُبل تصبحان صديقين
+oyuna girince görecek|سيراه الطرف الآخر عند فتح اللعبة
+bu rakibin süresi doldu|مرّ على المباراة أكثر من 24 ساعة
+arkadaşın şu an menüde değil|صديقك ليس في القائمة الرئيسية الآن
+oyunu açınca yeniden dene|حاول مجددًا عندما يفتح اللعبة
+{} seni maça çağırıyor|دعوة إلى مباراة من {}
+gel|العب
+şimdi değil|ليس الآن
+{} şimdi gelemiyor|يتعذّر على {} الانضمام الآن
+henüz arkadaşın yok. hızlı maçtan sonra rakibinin yanındaki "arkadaş ekle"ye bas; o da kabul ederse burada görünür.|لا أصدقاء لديك بعد. بعد مباراة سريعة اضغط «إضافة صديق» بجانب خصمك، وإذا قُبل الطلب يظهر صديقك هنا.
+oyunda|في اللعبة
+çevrim dışı|غير متصل
+çağır|دعوة
+çağrılıyor…|نرسل الدعوة…
+sil|إزالة
+son rakipler (24 saat)|آخر الخصوم (24 ساعة)
+bağlantı yok|لا يوجد اتصال
+biraz sonra yeniden dene|حاول مجددًا بعد قليل
+listen bu telefonda durur. arkadaşını çağırabilmen için o da oyunu açmış ve menüde olmalı.|تبقى قائمة أصدقائك على هذا الهاتف. لدعوة صديق يجب أن تكون اللعبة مفتوحة عنده على القائمة الرئيسية.
+bağlantı koptu · yeniden bağlanıyor {} · bu arada yerine bot oynuyor|انقطع الاتصال · نعيد الاتصال {} · وبوت يلعب مكانك الآن
+rakip attı · {}|الخصم سجّل · {}
+1. oyuncu attı|اللاعب 1 سجّل
+2. oyuncu attı|اللاعب 2 سجّل
+{} · havadan gol|{} · هدف على الطائر
+günün vuruşu: {} hak · pano {}/{}|ركلة اليوم: {0} {0#محاولة واحدة/محاولتان/محاولات/محاولة} · اللوحة {1}/{2}
+👥 {} arkadaş olmak istiyor|👥 طلب صداقة من {}
+🎮 {} seni maça çağırıyor|🎮 دعوة إلى مباراة من {}
+odayı kuran oyundan çıktı · dönmesini bekliyoruz ({} sn)|خرج صاحب الغرفة · ننتظر عودته ({} ث)
+odayı kuran döndü|عاد صاحب الغرفة
+hazır ol · {} saniye sonra sürüyor|استعد · نكمل بعد {} ث
+odayı kuran {} saniyede oyuna dönmedi, maç bitti.|لم يرجع صاحب الغرفة خلال {} ث، فانتهت المباراة.
+odayı kuran {} saniyede oyuna dönmedi, oda kapandı.|لم يرجع صاحب الغرفة خلال {} ث، فأُغلقت الغرفة.
+odayı kuran {} saniyede oyuna dönmedi.|لم يرجع صاحب الغرفة خلال {} ث.
+odayı kuran {} saniyelik bekleme hakkını doldurdu, maç bitti.|استنفد صاحب الغرفة رصيد التوقف ({} ث)، فانتهت المباراة.
+odayı kuran {} saniyelik bekleme hakkını doldurdu, oda kapandı.|استنفد صاحب الغرفة رصيد التوقف ({} ث)، فأُغلقت الغرفة.
+odayı kuran {} saniyelik bekleme hakkını doldurdu.|استنفد صاحب الغرفة رصيد التوقف ({} ث).
+odayı kuran {} saniyede oyuna dönmedi: galibiyet senin.|لم يرجع صاحب الغرفة خلال {} ث: الفوز لك.
+odayı kuran {} saniyelik bekleme hakkını doldurdu: galibiyet senin.|استنفد صاحب الغرفة رصيد التوقف ({} ث): الفوز لك.
++{} ✦ yıldız tozu · maç erken bittiği için oynanan süre kadar|+{} ✦ من غبار النجوم · انتهت المباراة مبكرًا، فالمكافأة بقدر وقت اللعب
+maça döndün|عدت إلى المباراة
+hazır ol · {} saniye sonra sürüyor · kalan bekleme hakkın {} sn|استعد · نكمل بعد {0} ث · رصيد التوقف المتبقي: {1} ث
+maç bitti: {} saniyelik bekleme hakkın doldu.|انتهت المباراة: نفد رصيد توقفك ({} ث).
+maç bitti: oyundan {} saniyeden uzun çıktın.|انتهت المباراة: غبت عن اللعبة أكثر من {} ث.
+rakip öndeydi, galibiyet ona yazıldı.|كان خصمك متقدمًا، فاحتُسب الفوز له.
+uygulamadan çıkarsan maç durur; kalan bekleme hakkın {} sn.|إن خرجت من التطبيق تتوقف المباراة؛ رصيد التوقف المتبقي: {} ث.
+maç bitti: {} saniyelik bekleme hakkın doldu. rakip öndeydi, galibiyet ona yazıldı.|انتهت المباراة: نفد رصيد توقفك ({} ث). كان خصمك متقدمًا، فاحتُسب الفوز له.
+maç bitti: oyundan {} saniyeden uzun çıktın. rakip öndeydi, galibiyet ona yazıldı.|انتهت المباراة: غبت عن اللعبة أكثر من {} ث. كان خصمك متقدمًا، فاحتُسب الفوز له.
+sahanı seç|اختر ملعبك
+sonra menüden değiştirebilirsin|يمكنك تغييره لاحقًا من القائمة
+bir sahaya dokun, önünde büyüsün|المس ملعبًا لتراه أمامك
+küçük¤|صغير
+orta¤|متوسط
+büyük¤|كبير
+hızlı, bol gol|سريع وأهدافه كثيرة
+dengeli|متوازن
+geniş alan, büyük kale|مساحة أوسع ومرمى كبير
+saha|الملعب
+kale: normal|المرمى: عادي
+kale: dev|المرمى: عملاق
+dev|عملاق
+arkadaşının oyunu eski sürümde, bu yüzden saha orta.|لدى صديقك إصدار قديم من اللعبة، لذلك الملعب متوسط.
+devam¤|متابعة
+saha nasıldı?|كيف كان الملعب؟
+küçüktü|صغير جدًا
+tam iyi¤|مناسب تمامًا
+büyüktü|كبير جدًا
+saha: küçük|الملعب: صغير
+saha: orta|الملعب: متوسط
+saha: büyük|الملعب: كبير
+küçük saha|ملعب صغير
+büyük saha|ملعب كبير
+küçük saha, dev kale|صغير، مرمى عملاق
+orta saha, dev kale|متوسط، مرمى عملاق
+büyük saha, dev kale|كبير، مرمى عملاق
+küçük, dev kale|صغير، مرمى عملاق
+orta, dev kale|متوسط، مرمى عملاق
+büyük, dev kale|كبير، مرمى عملاق
+küçük¤.|صغير.
+orta¤.|متوسط.
+büyük¤.|كبير.
+sıradaki maç: küçük saha. menüden değiştirebilirsin.|المباراة القادمة: ملعب صغير. يمكنك تغييره من القائمة.
+sıradaki maç: orta saha. menüden değiştirebilirsin.|المباراة القادمة: ملعب متوسط. يمكنك تغييره من القائمة.
+sıradaki maç: büyük saha. menüden değiştirebilirsin.|المباراة القادمة: ملعب كبير. يمكنك تغييره من القائمة.
+saha: küçük. menüden değiştirebilirsin.|الملعب: صغير. يمكنك تغييره من القائمة.
+saha: orta. menüden değiştirebilirsin.|الملعب: متوسط. يمكنك تغييره من القائمة.
+saha: büyük. menüden değiştirebilirsin.|الملعب: كبير. يمكنك تغييره من القائمة.
+zaten en büyük sahadasın. menüden değiştirebilirsin.|أنت في أكبر ملعب بالفعل. يمكنك تغييره من القائمة.
+zaten en küçük sahadasın. menüden değiştirebilirsin.|أنت في أصغر ملعب بالفعل. يمكنك تغييره من القائمة.
+kale:|المرمى:`;

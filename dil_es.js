@@ -1377,4 +1377,46 @@ maç bitti: oyundan {} saniyeden uzun çıktın.|Fin del partido: estuviste fuer
 rakip öndeydi, galibiyet ona yazıldı.|Tu rival iba ganando, así que la victoria es suya.
 uygulamadan çıkarsan maç durur; kalan bekleme hakkın {} sn.|Si sales de la app, el partido se pausa; pausa restante: {} s.
 maç bitti: {} saniyelik bekleme hakkın doldu. rakip öndeydi, galibiyet ona yazıldı.|Fin del partido: agotaste tu pausa de {} s. Tu rival iba ganando, así que la victoria es suya.
-maç bitti: oyundan {} saniyeden uzun çıktın. rakip öndeydi, galibiyet ona yazıldı.|Fin del partido: estuviste fuera más de {} s. Tu rival iba ganando, así que la victoria es suya.`;
+maç bitti: oyundan {} saniyeden uzun çıktın. rakip öndeydi, galibiyet ona yazıldı.|Fin del partido: estuviste fuera más de {} s. Tu rival iba ganando, así que la victoria es suya.
+sahanı seç|Elige tu cancha
+sonra menüden değiştirebilirsin|Puedes cambiarla después en el menú
+bir sahaya dokun, önünde büyüsün|Toca una cancha y mira cómo cambia
+küçük¤|Pequeña
+orta¤|Mediana
+büyük¤|Grande
+hızlı, bol gol|Rápida, muchos goles
+dengeli|Equilibrada
+geniş alan, büyük kale|Más espacio, portería grande
+saha|Cancha
+kale: normal|Portería: Normal
+kale: dev|Portería: Gigante
+dev|Gigante
+arkadaşının oyunu eski sürümde, bu yüzden saha orta.|Tu amigo tiene una versión anterior del juego, por eso la cancha es mediana.
+devam¤|Continuar
+saha nasıldı?|¿Qué tal la cancha?
+küçüktü|Muy pequeña
+tam iyi¤|Perfecta
+büyüktü|Muy grande
+saha: küçük|Cancha: Pequeña
+saha: orta|Cancha: Mediana
+saha: büyük|Cancha: Grande
+küçük saha|Cancha pequeña
+büyük saha|Cancha grande
+küçük saha, dev kale|Pequeña, megaportería
+orta saha, dev kale|Mediana, megaportería
+büyük saha, dev kale|Grande, megaportería
+küçük, dev kale|Pequeña, megaportería
+orta, dev kale|Mediana, megaportería
+büyük, dev kale|Grande, megaportería
+küçük¤.|Pequeña.
+orta¤.|Mediana.
+büyük¤.|Grande.
+sıradaki maç: küçük saha. menüden değiştirebilirsin.|Próximo partido: cancha pequeña. Puedes cambiarla en el menú.
+sıradaki maç: orta saha. menüden değiştirebilirsin.|Próximo partido: cancha mediana. Puedes cambiarla en el menú.
+sıradaki maç: büyük saha. menüden değiştirebilirsin.|Próximo partido: cancha grande. Puedes cambiarla en el menú.
+saha: küçük. menüden değiştirebilirsin.|Cancha: Pequeña. Puedes cambiarla en el menú.
+saha: orta. menüden değiştirebilirsin.|Cancha: Mediana. Puedes cambiarla en el menú.
+saha: büyük. menüden değiştirebilirsin.|Cancha: Grande. Puedes cambiarla en el menú.
+zaten en büyük sahadasın. menüden değiştirebilirsin.|Ya juegas en la cancha más grande. Puedes cambiarla en el menú.
+zaten en küçük sahadasın. menüden değiştirebilirsin.|Ya juegas en la cancha más pequeña. Puedes cambiarla en el menú.
+kale:|Portería:`;

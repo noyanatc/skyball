@@ -1380,4 +1380,46 @@ maç bitti: oyundan {} saniyeden uzun çıktın.|انتهت المباراة: غ
 rakip öndeydi, galibiyet ona yazıldı.|كان خصمك متقدمًا، فاحتُسب الفوز له.
 uygulamadan çıkarsan maç durur; kalan bekleme hakkın {} sn.|إن خرجت من التطبيق تتوقف المباراة؛ رصيد التوقف المتبقي: {} ث.
 maç bitti: {} saniyelik bekleme hakkın doldu. rakip öndeydi, galibiyet ona yazıldı.|انتهت المباراة: نفد رصيد توقفك ({} ث). كان خصمك متقدمًا، فاحتُسب الفوز له.
-maç bitti: oyundan {} saniyeden uzun çıktın. rakip öndeydi, galibiyet ona yazıldı.|انتهت المباراة: غبت عن اللعبة أكثر من {} ث. كان خصمك متقدمًا، فاحتُسب الفوز له.`;
+maç bitti: oyundan {} saniyeden uzun çıktın. rakip öndeydi, galibiyet ona yazıldı.|انتهت المباراة: غبت عن اللعبة أكثر من {} ث. كان خصمك متقدمًا، فاحتُسب الفوز له.
+sahanı seç|اختر ملعبك
+sonra menüden değiştirebilirsin|يمكنك تغييره لاحقًا من القائمة
+bir sahaya dokun, önünde büyüsün|المس ملعبًا لتراه أمامك
+küçük¤|صغير
+orta¤|متوسط
+büyük¤|كبير
+hızlı, bol gol|سريع وأهدافه كثيرة
+dengeli|متوازن
+geniş alan, büyük kale|مساحة أوسع ومرمى كبير
+saha|الملعب
+kale: normal|المرمى: عادي
+kale: dev|المرمى: عملاق
+dev|عملاق
+arkadaşının oyunu eski sürümde, bu yüzden saha orta.|لدى صديقك إصدار قديم من اللعبة، لذلك الملعب متوسط.
+devam¤|متابعة
+saha nasıldı?|كيف كان الملعب؟
+küçüktü|صغير جدًا
+tam iyi¤|مناسب تمامًا
+büyüktü|كبير جدًا
+saha: küçük|الملعب: صغير
+saha: orta|الملعب: متوسط
+saha: büyük|الملعب: كبير
+küçük saha|ملعب صغير
+büyük saha|ملعب كبير
+küçük saha, dev kale|صغير، مرمى عملاق
+orta saha, dev kale|متوسط، مرمى عملاق
+büyük saha, dev kale|كبير، مرمى عملاق
+küçük, dev kale|صغير، مرمى عملاق
+orta, dev kale|متوسط، مرمى عملاق
+büyük, dev kale|كبير، مرمى عملاق
+küçük¤.|صغير.
+orta¤.|متوسط.
+büyük¤.|كبير.
+sıradaki maç: küçük saha. menüden değiştirebilirsin.|المباراة القادمة: ملعب صغير. يمكنك تغييره من القائمة.
+sıradaki maç: orta saha. menüden değiştirebilirsin.|المباراة القادمة: ملعب متوسط. يمكنك تغييره من القائمة.
+sıradaki maç: büyük saha. menüden değiştirebilirsin.|المباراة القادمة: ملعب كبير. يمكنك تغييره من القائمة.
+saha: küçük. menüden değiştirebilirsin.|الملعب: صغير. يمكنك تغييره من القائمة.
+saha: orta. menüden değiştirebilirsin.|الملعب: متوسط. يمكنك تغييره من القائمة.
+saha: büyük. menüden değiştirebilirsin.|الملعب: كبير. يمكنك تغييره من القائمة.
+zaten en büyük sahadasın. menüden değiştirebilirsin.|أنت في أكبر ملعب بالفعل. يمكنك تغييره من القائمة.
+zaten en küçük sahadasın. menüden değiştirebilirsin.|أنت في أصغر ملعب بالفعل. يمكنك تغييره من القائمة.
+kale:|المرمى:`;

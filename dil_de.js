@@ -1376,4 +1376,46 @@ maç bitti: oyundan {} saniyeden uzun çıktın.|Match vorbei: Du warst länger 
 rakip öndeydi, galibiyet ona yazıldı.|Dein Gegner lag vorn, also geht der Sieg an ihn.
 uygulamadan çıkarsan maç durur; kalan bekleme hakkın {} sn.|Wenn du die App verlässt, pausiert das Match; Pausenzeit übrig: {} s.
 maç bitti: {} saniyelik bekleme hakkın doldu. rakip öndeydi, galibiyet ona yazıldı.|Match vorbei: Deine Pausenzeit von {} s ist verbraucht. Dein Gegner lag vorn, also geht der Sieg an ihn.
-maç bitti: oyundan {} saniyeden uzun çıktın. rakip öndeydi, galibiyet ona yazıldı.|Match vorbei: Du warst länger als {} s weg. Dein Gegner lag vorn, also geht der Sieg an ihn.`;
+maç bitti: oyundan {} saniyeden uzun çıktın. rakip öndeydi, galibiyet ona yazıldı.|Match vorbei: Du warst länger als {} s weg. Dein Gegner lag vorn, also geht der Sieg an ihn.
+sahanı seç|Wähl dein Spielfeld
+sonra menüden değiştirebilirsin|Später im Menü änderbar
+bir sahaya dokun, önünde büyüsün|Tipp auf einen Platz, um ihn zu sehen
+küçük¤|Klein
+orta¤|Mittel
+büyük¤|Groß
+hızlı, bol gol|Schnell, viele Tore
+dengeli|Ausgewogen
+geniş alan, büyük kale|Viel Raum, großes Tor
+saha|Platz
+kale: normal|Tor: Normal
+kale: dev|Tor: Riesig
+dev|Riesig
+arkadaşının oyunu eski sürümde, bu yüzden saha orta.|Dein Freund hat eine ältere Version des Spiels, deshalb ist der Platz mittelgroß.
+devam¤|Weiter
+saha nasıldı?|Wie war der Platz?
+küçüktü|Zu klein
+tam iyi¤|Genau richtig
+büyüktü|Zu groß
+saha: küçük|Platz: Klein
+saha: orta|Platz: Mittel
+saha: büyük|Platz: Groß
+küçük saha|Kleiner Platz
+büyük saha|Großer Platz
+küçük saha, dev kale|Klein, Riesentor
+orta saha, dev kale|Mittel, Riesentor
+büyük saha, dev kale|Groß, Riesentor
+küçük, dev kale|Klein, Riesentor
+orta, dev kale|Mittel, Riesentor
+büyük, dev kale|Groß, Riesentor
+küçük¤.|Klein.
+orta¤.|Mittel.
+büyük¤.|Groß.
+sıradaki maç: küçük saha. menüden değiştirebilirsin.|Nächstes Match: kleiner Platz. Ändern kannst du das im Menü.
+sıradaki maç: orta saha. menüden değiştirebilirsin.|Nächstes Match: mittelgroßer Platz. Ändern kannst du das im Menü.
+sıradaki maç: büyük saha. menüden değiştirebilirsin.|Nächstes Match: großer Platz. Ändern kannst du das im Menü.
+saha: küçük. menüden değiştirebilirsin.|Platz: Klein. Ändern kannst du das im Menü.
+saha: orta. menüden değiştirebilirsin.|Platz: Mittel. Ändern kannst du das im Menü.
+saha: büyük. menüden değiştirebilirsin.|Platz: Groß. Ändern kannst du das im Menü.
+zaten en büyük sahadasın. menüden değiştirebilirsin.|Du spielst schon auf dem größten Platz. Ändern kannst du das im Menü.
+zaten en küçük sahadasın. menüden değiştirebilirsin.|Du spielst schon auf dem kleinsten Platz. Ändern kannst du das im Menü.
+kale:|Tor:`;

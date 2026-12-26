@@ -1379,4 +1379,46 @@ maç bitti: oyundan {} saniyeden uzun çıktın.|Match over: you were away for m
 rakip öndeydi, galibiyet ona yazıldı.|Your rival was ahead, so the win goes to them.
 uygulamadan çıkarsan maç durur; kalan bekleme hakkın {} sn.|If you leave the app, the match pauses; pause time left: {} s.
 maç bitti: {} saniyelik bekleme hakkın doldu. rakip öndeydi, galibiyet ona yazıldı.|Match over: you used up your {} s of pause time. Your rival was ahead, so the win goes to them.
-maç bitti: oyundan {} saniyeden uzun çıktın. rakip öndeydi, galibiyet ona yazıldı.|Match over: you were away for more than {} s. Your rival was ahead, so the win goes to them.`;
+maç bitti: oyundan {} saniyeden uzun çıktın. rakip öndeydi, galibiyet ona yazıldı.|Match over: you were away for more than {} s. Your rival was ahead, so the win goes to them.
+sahanı seç|Choose your field
+sonra menüden değiştirebilirsin|You can change it later in the menu
+bir sahaya dokun, önünde büyüsün|Tap a field to see it live
+küçük¤|Small
+orta¤|Medium
+büyük¤|Large
+hızlı, bol gol|Fast, lots of goals
+dengeli|Balanced
+geniş alan, büyük kale|More space, bigger goals
+saha|Field
+kale: normal|Goal: Normal
+kale: dev|Goal: Giant
+dev|Giant
+arkadaşının oyunu eski sürümde, bu yüzden saha orta.|Your friend has an older version of the game, so the field is Medium.
+devam¤|Continue
+saha nasıldı?|How was the field?
+küçüktü|Too small
+tam iyi¤|Just right
+büyüktü|Too big
+saha: küçük|Field: Small
+saha: orta|Field: Medium
+saha: büyük|Field: Large
+küçük saha|Small field
+büyük saha|Large field
+küçük saha, dev kale|Small, giant goal
+orta saha, dev kale|Medium, giant goal
+büyük saha, dev kale|Large, giant goal
+küçük, dev kale|Small, giant goal
+orta, dev kale|Medium, giant goal
+büyük, dev kale|Large, giant goal
+küçük¤.|Small.
+orta¤.|Medium.
+büyük¤.|Large.
+sıradaki maç: küçük saha. menüden değiştirebilirsin.|Next match: small field. You can change it in the menu.
+sıradaki maç: orta saha. menüden değiştirebilirsin.|Next match: medium field. You can change it in the menu.
+sıradaki maç: büyük saha. menüden değiştirebilirsin.|Next match: large field. You can change it in the menu.
+saha: küçük. menüden değiştirebilirsin.|Field: Small. You can change it in the menu.
+saha: orta. menüden değiştirebilirsin.|Field: Medium. You can change it in the menu.
+saha: büyük. menüden değiştirebilirsin.|Field: Large. You can change it in the menu.
+zaten en büyük sahadasın. menüden değiştirebilirsin.|You're already on the largest field. You can change it in the menu.
+zaten en küçük sahadasın. menüden değiştirebilirsin.|You're already on the smallest field. You can change it in the menu.
+kale:|Goal:`;

@@ -1376,4 +1376,46 @@ maç bitti: oyundan {} saniyeden uzun çıktın.|Match terminé : ton absence a
 rakip öndeydi, galibiyet ona yazıldı.|Ton adversaire menait, la victoire lui revient.
 uygulamadan çıkarsan maç durur; kalan bekleme hakkın {} sn.|Si tu quittes l'appli, le match se met en pause ; pause restante : {} s.
 maç bitti: {} saniyelik bekleme hakkın doldu. rakip öndeydi, galibiyet ona yazıldı.|Match terminé : tu as épuisé ton temps de pause ({} s). Ton adversaire menait, la victoire lui revient.
-maç bitti: oyundan {} saniyeden uzun çıktın. rakip öndeydi, galibiyet ona yazıldı.|Match terminé : ton absence a duré plus de {} s. Ton adversaire menait, la victoire lui revient.`;
+maç bitti: oyundan {} saniyeden uzun çıktın. rakip öndeydi, galibiyet ona yazıldı.|Match terminé : ton absence a duré plus de {} s. Ton adversaire menait, la victoire lui revient.
+sahanı seç|Choisis ton terrain
+sonra menüden değiştirebilirsin|Tu pourras changer dans le menu
+bir sahaya dokun, önünde büyüsün|Touche un terrain pour le voir
+küçük¤|Petit
+orta¤|Moyen
+büyük¤|Grand
+hızlı, bol gol|Rapide, plein de buts
+dengeli|Équilibré
+geniş alan, büyük kale|Plus d'espace, grand but
+saha|Terrain
+kale: normal|But : Normal
+kale: dev|But : Géant
+dev|Géant
+arkadaşının oyunu eski sürümde, bu yüzden saha orta.|Ton ami a une vieille version du jeu : le terrain est de taille moyenne.
+devam¤|Continuer
+saha nasıldı?|Le terrain, ça allait ?
+küçüktü|Trop petit
+tam iyi¤|Parfait
+büyüktü|Trop grand
+saha: küçük|Terrain : Petit
+saha: orta|Terrain : Moyen
+saha: büyük|Terrain : Grand
+küçük saha|Petit terrain
+büyük saha|Grand terrain
+küçük saha, dev kale|Petit, but géant
+orta saha, dev kale|Moyen, but géant
+büyük saha, dev kale|Grand, but géant
+küçük, dev kale|Petit, but géant
+orta, dev kale|Moyen, but géant
+büyük, dev kale|Grand, but géant
+küçük¤.|Petit.
+orta¤.|Moyen.
+büyük¤.|Grand.
+sıradaki maç: küçük saha. menüden değiştirebilirsin.|Prochain match : petit terrain. Tu peux changer dans le menu.
+sıradaki maç: orta saha. menüden değiştirebilirsin.|Prochain match : terrain moyen. Tu peux changer dans le menu.
+sıradaki maç: büyük saha. menüden değiştirebilirsin.|Prochain match : grand terrain. Tu peux changer dans le menu.
+saha: küçük. menüden değiştirebilirsin.|Terrain : Petit. Tu peux changer dans le menu.
+saha: orta. menüden değiştirebilirsin.|Terrain : Moyen. Tu peux changer dans le menu.
+saha: büyük. menüden değiştirebilirsin.|Terrain : Grand. Tu peux changer dans le menu.
+zaten en büyük sahadasın. menüden değiştirebilirsin.|Tu es déjà sur le plus grand terrain. Tu peux changer dans le menu.
+zaten en küçük sahadasın. menüden değiştirebilirsin.|Tu es déjà sur le plus petit terrain. Tu peux changer dans le menu.
+kale:|But :`;

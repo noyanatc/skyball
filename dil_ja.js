@@ -1376,4 +1376,46 @@ maç bitti: oyundan {} saniyeden uzun çıktın.|試合終了：{0}秒以上ゲ�
 rakip öndeydi, galibiyet ona yazıldı.|相手がリードしていたので、相手の勝ちです。
 uygulamadan çıkarsan maç durur; kalan bekleme hakkın {} sn.|アプリから出ると試合は止まります。残りのポーズ時間：{0}秒。
 maç bitti: {} saniyelik bekleme hakkın doldu. rakip öndeydi, galibiyet ona yazıldı.|試合終了：ポーズ時間{0}秒を使いきりました。相手がリードしていたので、相手の勝ちです。
-maç bitti: oyundan {} saniyeden uzun çıktın. rakip öndeydi, galibiyet ona yazıldı.|試合終了：{0}秒以上ゲームから出ていました。相手がリードしていたので、相手の勝ちです。`;
+maç bitti: oyundan {} saniyeden uzun çıktın. rakip öndeydi, galibiyet ona yazıldı.|試合終了：{0}秒以上ゲームから出ていました。相手がリードしていたので、相手の勝ちです。
+sahanı seç|コートを選ぼう
+sonra menüden değiştirebilirsin|あとでメニューから変えられます
+bir sahaya dokun, önünde büyüsün|コートをタップすると目の前で変わります
+küçük¤|小
+orta¤|中
+büyük¤|大
+hızlı, bol gol|速くてゴールたくさん
+dengeli|バランスよし
+geniş alan, büyük kale|ひろくてゴールも大きい
+saha|コート
+kale: normal|ゴール：ふつう
+kale: dev|ゴール：巨大
+dev|巨大
+arkadaşının oyunu eski sürümde, bu yüzden saha orta.|友だちのゲームが古いバージョンなので、コートは「中」になります。
+devam¤|次へ
+saha nasıldı?|コートはどうだった？
+küçüktü|小さすぎ
+tam iyi¤|ちょうどいい
+büyüktü|大きすぎ
+saha: küçük|コート：小
+saha: orta|コート：中
+saha: büyük|コート：大
+küçük saha|小さいコート
+büyük saha|大きいコート
+küçük saha, dev kale|小、巨大ゴール
+orta saha, dev kale|中、巨大ゴール
+büyük saha, dev kale|大、巨大ゴール
+küçük, dev kale|小、巨大ゴール
+orta, dev kale|中、巨大ゴール
+büyük, dev kale|大、巨大ゴール
+küçük¤.|小。
+orta¤.|中。
+büyük¤.|大。
+sıradaki maç: küçük saha. menüden değiştirebilirsin.|次の試合：小さいコート。メニューで変えられます。
+sıradaki maç: orta saha. menüden değiştirebilirsin.|次の試合：中くらいのコート。メニューで変えられます。
+sıradaki maç: büyük saha. menüden değiştirebilirsin.|次の試合：大きいコート。メニューで変えられます。
+saha: küçük. menüden değiştirebilirsin.|コート：小。メニューで変えられます。
+saha: orta. menüden değiştirebilirsin.|コート：中。メニューで変えられます。
+saha: büyük. menüden değiştirebilirsin.|コート：大。メニューで変えられます。
+zaten en büyük sahadasın. menüden değiştirebilirsin.|もういちばん大きいコートです。メニューで変えられます。
+zaten en küçük sahadasın. menüden değiştirebilirsin.|もういちばん小さいコートです。メニューで変えられます。
+kale:|ゴール:`;

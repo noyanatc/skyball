@@ -1376,4 +1376,46 @@ maç bitti: oyundan {} saniyeden uzun çıktın.|Laga selesai: kamu keluar lebih
 rakip öndeydi, galibiyet ona yazıldı.|Lawanmu sedang unggul, jadi dia yang menang.
 uygulamadan çıkarsan maç durur; kalan bekleme hakkın {} sn.|Kalau kamu keluar dari app, laga dijeda; sisa jeda: {} dtk.
 maç bitti: {} saniyelik bekleme hakkın doldu. rakip öndeydi, galibiyet ona yazıldı.|Laga selesai: jatah jedamu ({} dtk) sudah habis. Lawanmu sedang unggul, jadi dia yang menang.
-maç bitti: oyundan {} saniyeden uzun çıktın. rakip öndeydi, galibiyet ona yazıldı.|Laga selesai: kamu keluar lebih dari {} dtk. Lawanmu sedang unggul, jadi dia yang menang.`;
+maç bitti: oyundan {} saniyeden uzun çıktın. rakip öndeydi, galibiyet ona yazıldı.|Laga selesai: kamu keluar lebih dari {} dtk. Lawanmu sedang unggul, jadi dia yang menang.
+sahanı seç|Pilih lapanganmu
+sonra menüden değiştirebilirsin|Nanti bisa diubah di menu
+bir sahaya dokun, önünde büyüsün|Ketuk lapangan untuk melihatnya langsung
+küçük¤|Kecil
+orta¤|Sedang
+büyük¤|Besar
+hızlı, bol gol|Cepat, banyak gol
+dengeli|Seimbang
+geniş alan, büyük kale|Lebih luas, gawang besar
+saha|Lapangan
+kale: normal|Gawang: Normal
+kale: dev|Gawang: Jumbo
+dev|Jumbo
+arkadaşının oyunu eski sürümde, bu yüzden saha orta.|Game temanmu versi lama, jadi lapangannya ukuran sedang.
+devam¤|Lanjut
+saha nasıldı?|Lapangannya gimana?
+küçüktü|Terlalu kecil
+tam iyi¤|Pas banget
+büyüktü|Terlalu besar
+saha: küçük|Lapangan: Kecil
+saha: orta|Lapangan: Sedang
+saha: büyük|Lapangan: Besar
+küçük saha|Lapangan kecil
+büyük saha|Lapangan besar
+küçük saha, dev kale|Kecil, gawang jumbo
+orta saha, dev kale|Sedang, gawang jumbo
+büyük saha, dev kale|Besar, gawang jumbo
+küçük, dev kale|Kecil, gawang jumbo
+orta, dev kale|Sedang, gawang jumbo
+büyük, dev kale|Besar, gawang jumbo
+küçük¤.|Kecil.
+orta¤.|Sedang.
+büyük¤.|Besar.
+sıradaki maç: küçük saha. menüden değiştirebilirsin.|Laga berikutnya: lapangan kecil. Bisa diubah di menu.
+sıradaki maç: orta saha. menüden değiştirebilirsin.|Laga berikutnya: lapangan sedang. Bisa diubah di menu.
+sıradaki maç: büyük saha. menüden değiştirebilirsin.|Laga berikutnya: lapangan besar. Bisa diubah di menu.
+saha: küçük. menüden değiştirebilirsin.|Lapangan: Kecil. Bisa diubah di menu.
+saha: orta. menüden değiştirebilirsin.|Lapangan: Sedang. Bisa diubah di menu.
+saha: büyük. menüden değiştirebilirsin.|Lapangan: Besar. Bisa diubah di menu.
+zaten en büyük sahadasın. menüden değiştirebilirsin.|Kamu sudah di lapangan terbesar. Bisa diubah di menu.
+zaten en küçük sahadasın. menüden değiştirebilirsin.|Kamu sudah di lapangan terkecil. Bisa diubah di menu.
+kale:|Gawang:`;
