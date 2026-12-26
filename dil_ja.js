@@ -1418,4 +1418,14 @@ saha: orta. menüden değiştirebilirsin.|コート：中。メニューで変�
 saha: büyük. menüden değiştirebilirsin.|コート：大。メニューで変えられます。
 zaten en büyük sahadasın. menüden değiştirebilirsin.|もういちばん大きいコートです。メニューで変えられます。
 zaten en küçük sahadasın. menüden değiştirebilirsin.|もういちばん小さいコートです。メニューで変えられます。
-kale:|ゴール:`;
+kale:|ゴール:
+internetin çalışıyor ama oda kurulamadı. birazdan ya da başka bir ağda yeniden dene.|インターネットはつながっていますが、部屋を作れませんでした。少し待つか、別のネットワークで試してください。
+oyunun bir parçası gelmedi. internetini kontrol edip tekrar dene.|ゲームの一部が届いていません。ネットを確認して、もう一度お試しください。
+görünüm hâlâ hazırlanıyor…|まだ画面を準備しています…
+sade görünümle aç|シンプルな画面で開く
+yen, {} çık|勝って{}へ
+kalesinden çıkmaz.|ゴールから出てこない。
+köşelere vur.|すみをねらえ。
+hep ileri koşar.|いつも前へ走る。
+boş kalesini kolla.|がら空きのゴールをねらえ。
+kalesinden az çıkar.|めったにゴールをはなれない。`;

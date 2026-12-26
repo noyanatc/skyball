@@ -1418,4 +1418,14 @@ saha: orta. menüden değiştirebilirsin.|Platz: Mittel. Ändern kannst du das i
 saha: büyük. menüden değiştirebilirsin.|Platz: Groß. Ändern kannst du das im Menü.
 zaten en büyük sahadasın. menüden değiştirebilirsin.|Du spielst schon auf dem größten Platz. Ändern kannst du das im Menü.
 zaten en küçük sahadasın. menüden değiştirebilirsin.|Du spielst schon auf dem kleinsten Platz. Ändern kannst du das im Menü.
-kale:|Tor:`;
+kale:|Tor:
+internetin çalışıyor ama oda kurulamadı. birazdan ya da başka bir ağda yeniden dene.|Dein Internet funktioniert, aber der Raum konnte nicht erstellt werden. Versuch es gleich noch einmal oder in einem anderen Netz.
+oyunun bir parçası gelmedi. internetini kontrol edip tekrar dene.|Ein Teil des Spiels ist nicht angekommen. Prüf dein Internet und versuch's noch mal.
+görünüm hâlâ hazırlanıyor…|Grafik wird noch vorbereitet…
+sade görünümle aç|Mit einfacher Grafik öffnen
+yen, {} çık|Schlag ihn und steig auf: {}
+kalesinden çıkmaz.|Verlässt nie sein Tor.
+köşelere vur.|Ziel auf die Ecken.
+hep ileri koşar.|Rennt immer nach vorn.
+boş kalesini kolla.|Achte auf sein leeres Tor.
+kalesinden az çıkar.|Kommt selten raus.`;

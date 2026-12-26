@@ -1418,4 +1418,14 @@ saha: orta. menüden değiştirebilirsin.|Campo: Médio. Dá para mudar no menu.
 saha: büyük. menüden değiştirebilirsin.|Campo: Grande. Dá para mudar no menu.
 zaten en büyük sahadasın. menüden değiştirebilirsin.|Você já está no maior campo. Dá para mudar no menu.
 zaten en küçük sahadasın. menüden değiştirebilirsin.|Você já está no menor campo. Dá para mudar no menu.
-kale:|Gol:`;
+kale:|Gol:
+internetin çalışıyor ama oda kurulamadı. birazdan ya da başka bir ağda yeniden dene.|Sua internet funciona, mas não deu para criar a sala. Tente de novo daqui a pouco ou em outra rede.
+oyunun bir parçası gelmedi. internetini kontrol edip tekrar dene.|Uma parte do jogo não chegou. Veja sua internet e tente de novo.
+görünüm hâlâ hazırlanıyor…|Ainda preparando os gráficos…
+sade görünümle aç|Abrir com gráficos simples
+yen, {} çık|Vença e suba até {}
+kalesinden çıkmaz.|Nunca sai do gol.
+köşelere vur.|Mire nos cantos.
+hep ileri koşar.|Só sabe atacar.
+boş kalesini kolla.|Fique de olho no gol vazio.
+kalesinden az çıkar.|Quase não sai do gol.`;

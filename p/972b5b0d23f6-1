@@ -1,0 +1,280 @@
+ kaleyi açık unutmuşsun.|{}, you left the goal open.
+Trafik saat on iki yönündeydi. Haber vermiştim.|Traffic was at twelve o'clock. I did call it.
+O top benden izin almadı. İtiraz edeceğim.|That ball had no clearance. I'm filing a complaint.
+Sorun yok {}. Bir tur daha at.|No problem, {}. Go around once more.
+Pas geç! Kale müsait değil.|Go around! Goal not available.
+İniş izni reddedildi. Güzel ret.|Landing clearance denied. Nicely denied.
+Kapı kapalı, ışıklar sönük. Aferin.|Gate closed, lights out. Well done.
+Direk. Oraya bir engel ışığı takacağım.|The post. I'm putting a warning light on it.
+Direğe hasar tutanağı: bir adet.|Damage report for the post: one.
+Yakıt az. İlk gol kazanır.|Low fuel. First goal wins.
+Tek inişlik yerim var. Kim geliyor?|I have room for one landing. Who's coming?
+Saha on saniyeye kapanıyor.|Closing the airspace in ten.
+On saniye. Bu sefer ciddiyim.|Ten seconds. This time I mean it.
+{}, park yerin hazır. En önde.|{}, your stand is ready. Front row.
+Uçuş planını ben yazarım. Bu seferlik.|I'll file your flight plan. Just this once.
+Rapora 'olağan gün' yazıyorum. Tebrikler.|My report says 'ordinary day'. Congratulations.
+Fotoğrafını kuleye astım. Arananlar panosuna yani.|I hung your photo in the tower. On the wanted board, I mean.
+Hava kötüydü. Raporda öyle yazacak.|Bad weather. That's what the report will say.
+Kalkış sıranda bir numarasın.|You are number one for departure.
+Pisti kapatmadım. Bir maçlık yer var.|I haven't closed the runway. There's room for one more match.
+{}, beni duyuyorsan kanat salla.|{}, if you read me, rock your wings.
+Hareketsiz cisim. Süs mü bu?|Stationary object. Is this decoration?
+Anlaşıldı {}, kanat salladığını gördüm.|Roger, {}. I saw you rock your wings.
+Selam alındı. Bu aramızda kalsın.|Salute received. Let's keep it between us.
+kule anonsu|Tower radio
+bulut kulesi maçı telsizden izler. kapatınca yalnız sözleri susar, ışığı yanar.|The Cloud Tower watches the match on the radio. Off only mutes its lines; the light stays on.
+{} fuları|{} scarf
+25 gol attı|Scored 25 goals
+5 havadan gol attı|Scored 5 air goals
+3 yankı golü attı|Scored 3 echo goals
+topaç'ı yanına aldı|Got Topaç to join
+4 karakterle kazandı|Won with 4 characters
+kupa koşusu'nu kazandı|Won the Cup Run
+{}'a tüy · bot maçlarında · {}/{}|feather for {} · bot matches · {}/{}
+yeni fular: {}!|New scarf: {}!
+dolap'tan takabilirsin.|Put it on in the Locker.
+{} ustalığı {}!|{} mastery {}!
+ayağının çevresine yeni bir boncuk takıldı.|A new bead joined the ring at your feet.
+ustalık {}|Mastery {}
+sonraki boncuğa {} puan.|{0} {0#point/points} to the next bead.
+maç, gol ve galibiyet 1'er puan.|A match, a goal and a win give 1 point each.
+bütün boncuklar senin.|All the beads are yours.
+köstebek sahaya katıldı!|The Mole joined the pitch!
+dolap'tan seçebilirsin: turbo'da yerin altına dalar.|Pick it in the Locker: it dives underground on TURBO.
+kenardaki köstebek gollerini sayıyor: {}/{}|The mole by the pitch is counting your goals: {}/{}
+{} golde sahaya katılacak.|It joins the pitch at {0} {0#goal/goals}.
+{}/{} gol|{}/{} goals
+saha kenarındaki köstebek attığın golleri sayıyor: {} golde sana katılır. şimdi {}/{}.|The mole by the pitch counts the goals you score: it joins you at {0} {0#goal/goals}. Now {1}/{2}.
+köstebek|Mole
+＋ turbo'da yerin altına dalar, çıkınca topu fırlatır. － havada çaresizdir.|＋ Dives underground on TURBO, pops the ball up as it comes out. － Helpless in the air.
+yerin altından gider|Travels underground
+köstebek!|MOLE!
+yerin altından çıkıp topu kaldırdı|Came up from underground and lifted the ball
+Çinilerin ve gök mühürlerin birikiyor: menüde BUGÜN'e dokun.|Your tiles and sky seals are adding up: tap TODAY in the menu.
+Buz böyle kırılır: ne kadar hızlı basarsan o kadar çabuk.|That's how ice breaks: the faster you tap, the sooner you're out.
+tüylü yelken|Feathered Sail
+tüylü fener|Feathered Lantern
+tüylü uçurtma|Feathered Kite
+tüylü çark|Feathered Wheel
+tüylü tekir|Feathered Tabby
+tüylü davul|Feathered Drum
+tüylü pusula|Feathered Compass
+zümrüt yelken|Emerald Sail
+zümrüt fener|Emerald Lantern
+zümrüt uçurtma|Emerald Kite
+zümrüt çark|Emerald Wheel
+zümrüt tekir|Emerald Tabby
+zümrüt davul|Emerald Drum
+zümrüt pusula|Emerald Compass
+dev 0|Giant goal 0
+dev 1|Giant goal 1
+dev 2|Giant goal 2
+dev 3|Giant goal 3
+dev 4|Giant goal 4
+dev 5|Giant goal 5
+uzun pas yelken|Long Pass Sail
+uzun pas fener|Long Pass Lantern
+uzun pas uçurtma|Long Pass Kite
+uzun pas çark|Long Pass Wheel
+uzun pas tekir|Long Pass Tabby
+uzun pas davul|Long Pass Drum
+uzun pas pusula|Long Pass Compass
+demir eldiven yelken|Iron Glove Sail
+demir eldiven fener|Iron Glove Lantern
+demir eldiven uçurtma|Iron Glove Kite
+demir eldiven çark|Iron Glove Wheel
+demir eldiven tekir|Iron Glove Tabby
+demir eldiven davul|Iron Glove Drum
+demir eldiven pusula|Iron Glove Compass
+zıpzıp yelken|Hoppy Sail
+zıpzıp fener|Hoppy Lantern
+zıpzıp uçurtma|Hoppy Kite
+zıpzıp çark|Hoppy Wheel
+zıpzıp tekir|Hoppy Tabby
+zıpzıp davul|Hoppy Drum
+zıpzıp pusula|Hoppy Compass
+kıvrak yelken|Nimble Sail
+kıvrak fener|Nimble Lantern
+kıvrak uçurtma|Nimble Kite
+kıvrak çark|Nimble Wheel
+kıvrak tekir|Nimble Tabby
+kıvrak davul|Nimble Drum
+kıvrak pusula|Nimble Compass
+sabırlı yelken|Patient Sail
+sabırlı fener|Patient Lantern
+sabırlı uçurtma|Patient Kite
+sabırlı çark|Patient Wheel
+sabırlı tekir|Patient Tabby
+sabırlı davul|Patient Drum
+sabırlı pusula|Patient Compass
+şimşek yelken|Lightning Sail
+şimşek fener|Lightning Lantern
+şimşek uçurtma|Lightning Kite
+şimşek çark|Lightning Wheel
+şimşek tekir|Lightning Tabby
+şimşek davul|Lightning Drum
+şimşek pusula|Lightning Compass
+kaptan yelken|Captain Sail
+kaptan fener|Captain Lantern
+kaptan uçurtma|Captain Kite
+kaptan çark|Captain Wheel
+kaptan tekir|Captain Tabby
+kaptan davul|Captain Drum
+kaptan pusula|Captain Compass
+sessiz yelken|Quiet Sail
+sessiz fener|Quiet Lantern
+sessiz uçurtma|Quiet Kite
+sessiz çark|Quiet Wheel
+sessiz tekir|Quiet Tabby
+sessiz davul|Quiet Drum
+sessiz pusula|Quiet Compass
+perende yelken|Somersault Sail
+perende fener|Somersault Lantern
+perende uçurtma|Somersault Kite
+perende çark|Somersault Wheel
+perende tekir|Somersault Tabby
+perende davul|Somersault Drum
+perende pusula|Somersault Compass
+{} (rakip)|{} (rival)
+rövanş istendi|Rematch requested
+rakibin de rövanş'a basarsa başlar|Starts when your opponent taps Rematch too
+rakibin rövanş istiyor|Your opponent wants a rematch
+sen de rövanş'a basarsan başlar|Tap Rematch to start
+⚙ işaretli oyuncuyu bilgisayar oynatır|Players marked ⚙ are played by the computer
+rakip aranıyor… {} sn · rakip gelmezse ⚙ işaretli bir oyuncu katılır|Looking for an opponent… {} s · if nobody comes, a ⚙ player joins
+rövanş: ikiniz de basarsanız aynı rakiple yeni maç.|Rematch: if you both tap it, a new match with the same opponent.
+maç kapandı.|The match has closed.
+rakip aranıyor… {} sn|Looking for a rival… {} s
+{} dondu|{} frozen
+{} · {} km/sa|{} · {} km/h
+@{} dokunuş|{0} {0#touch/touches}
+@{} {} · {} {} dokunuş|{0} {1} · {2} {3} {3#touch/touches}
+1. oyuncu {} · 2. oyuncu {} dokunuş|Player 1: {0} · Player 2: {1} {1#touch/touches}
+1. oyuncu {} · {} {} dokunuş|Player 1: {0} · {1} {2} {2#touch/touches}
+{} {} · 2. oyuncu {} dokunuş|{0} {1} · Player 2: {2} {2#touch/touches}
+arkadaşın cloud outlaws içinde çevrimiçi › koda katıl'a bu kodu yazsın|Your friend types this code in Cloud Outlaws: Online › Join with code
+yeni karakter: {}|new character: {}
+yeni gökyüzü: {}|new sky: {}
+bağlantı koptu · yeniden bağlanıyor {} · bu arada yerine bot oynuyor|Connection lost · reconnecting {} · a bot plays for you meanwhile
+günün vuruşu: {} hak · pano {}/{}|Kick of the Day: {0} {0#try/tries} · Panel {1}/{2}
+yıldız tozu|star dust
+final|Final
+maç kapandı|The match has closed
+20 dakikada sonuç çıkmadı, maç bitirildi|No result in 20 minutes, so the match was ended
+sunucuyla bağlantı kapandı|The connection to the server closed
+arkadaşlar|Friends
+arkadaşın bekleniyor… {} sn|Waiting for your friend… {} s
+gelmezse oda kapanır|the room closes if they don't come
+artık arkadaşın · çevrim içi > arkadaşlar|is now your friend · Online > Friends
+kabul|Accept
+hayır|No
+arkadaş ekle|Add friend
+engelle|Block
+şikâyet et|Report
+istek gitti. kabul ederse arkadaş olursunuz.|Request sent. If they accept, you'll be friends.
+engellensin mi? bir daha seninle eşleşmez.|Block them? You won't be matched again.
+evet, engelle|Yes, block
+vazgeç|Cancel
+engellendi. bir daha seninle eşleşmeyecek.|Blocked. You won't be matched again.
+neden?|Why?
+adı uygunsuz|Bad name
+oyunu bozuyor|Ruining the game
+başka|Other
+şikâyetin kaydedildi. istersen|Your report was saved. You can also
+{} arkadaş olmak istiyor|{} wants to be friends
+istek gitti|Request sent
+istek gitmedi|Request not sent
+kabul ederse arkadaş olursunuz|If they accept, you'll be friends
+oyuna girince görecek|They'll see it when they open the game
+bu rakibin süresi doldu|More than 24 hours since your match
+arkadaşın şu an menüde değil|Your friend isn't in the menu right now
+oyunu açınca yeniden dene|Try again when they open the game
+{} seni maça çağırıyor|{} invites you to a match
+gel|Join
+şimdi değil|Not now
+{} şimdi gelemiyor|{} can't come right now
+henüz arkadaşın yok. hızlı maçtan sonra rakibinin yanındaki "arkadaş ekle"ye bas; o da kabul ederse burada görünür.|No friends yet. After a quick match, tap "Add friend" next to your rival. If they accept, they'll show up here.
+oyunda|in the game
+çevrim dışı|offline
+çağır|Invite
+çağrılıyor…|Inviting…
+sil|Remove
+son rakipler (24 saat)|Recent rivals (24 h)
+bağlantı yok|No connection
+biraz sonra yeniden dene|Try again in a moment
+listen bu telefonda durur. arkadaşını çağırabilmen için o da oyunu açmış ve menüde olmalı.|Your list stays on this phone. To invite a friend, they need to have the game open and be in the menu.
+dil indiriliyor…|Getting the language…
+dil indirilemedi. internetini kontrol edip tekrar dene.|Could not get the language. Check your internet and try again.
+odayı kuran oyundan çıktı · dönmesini bekliyoruz ({} sn)|The host left the game · waiting for them ({} s)
+odayı kuran döndü|The host is back
+hazır ol · {} saniye sonra sürüyor|Get ready · play resumes in {} s
+odayı kuran {} saniyede oyuna dönmedi, maç bitti.|The host didn't return within {} s, so the match is over.
+odayı kuran {} saniyede oyuna dönmedi, oda kapandı.|The host didn't return within {} s, so the room closed.
+odayı kuran {} saniyede oyuna dönmedi.|The host didn't return within {} s.
+odayı kuran {} saniyelik bekleme hakkını doldurdu, maç bitti.|The host used up their {} s of pause time, so the match is over.
+odayı kuran {} saniyelik bekleme hakkını doldurdu, oda kapandı.|The host used up their {} s of pause time, so the room closed.
+odayı kuran {} saniyelik bekleme hakkını doldurdu.|The host used up their {} s of pause time.
+odayı kuran {} saniyede oyuna dönmedi: galibiyet senin.|The host didn't return within {} s: the win is yours.
+odayı kuran {} saniyelik bekleme hakkını doldurdu: galibiyet senin.|The host used up their {} s of pause time: the win is yours.
++{} ✦ yıldız tozu · maç erken bittiği için oynanan süre kadar|+{} ✦ star dust · early finish, based on time played
+maça döndün|You're back in the match
+hazır ol · {} saniye sonra sürüyor · kalan bekleme hakkın {} sn|Get ready · play resumes in {0} s · pause time left: {1} s
+maç bitti: {} saniyelik bekleme hakkın doldu.|Match over: you used up your {} s of pause time.
+maç bitti: oyundan {} saniyeden uzun çıktın.|Match over: you were away for more than {} s.
+rakip öndeydi, galibiyet ona yazıldı.|Your rival was ahead, so the win goes to them.
+uygulamadan çıkarsan maç durur; kalan bekleme hakkın {} sn.|If you leave the app, the match pauses; pause time left: {} s.
+maç bitti: {} saniyelik bekleme hakkın doldu. rakip öndeydi, galibiyet ona yazıldı.|Match over: you used up your {} s of pause time. Your rival was ahead, so the win goes to them.
+maç bitti: oyundan {} saniyeden uzun çıktın. rakip öndeydi, galibiyet ona yazıldı.|Match over: you were away for more than {} s. Your rival was ahead, so the win goes to them.
+sahanı seç|Choose your field
+sonra menüden değiştirebilirsin|You can change it later in the menu
+bir sahaya dokun, önünde büyüsün|Tap a field to see it live
+küçük¤|Small
+orta¤|Medium
+büyük¤|Large
+hızlı, bol gol|Fast, lots of goals
+dengeli|Balanced
+geniş alan, büyük kale|More space, bigger goals
+saha|Field
+kale: normal|Goal: Normal
+kale: dev|Goal: Giant
+dev|Giant
+arkadaşının oyunu eski sürümde, bu yüzden saha orta.|Your friend has an older version of the game, so the field is Medium.
+devam¤|Continue
+saha nasıldı?|How was the field?
+küçüktü|Too small
+tam iyi¤|Just right
+büyüktü|Too big
+saha: küçük|Field: Small
+saha: orta|Field: Medium
+saha: büyük|Field: Large
+küçük saha|Small field
+büyük saha|Large field
+küçük saha, dev kale|Small, giant goal
+orta saha, dev kale|Medium, giant goal
+büyük saha, dev kale|Large, giant goal
+küçük, dev kale|Small, giant goal
+orta, dev kale|Medium, giant goal
+büyük, dev kale|Large, giant goal
+küçük¤.|Small.
+orta¤.|Medium.
+büyük¤.|Large.
+sıradaki maç: küçük saha. menüden değiştirebilirsin.|Next match: small field. You can change it in the menu.
+sıradaki maç: orta saha. menüden değiştirebilirsin.|Next match: medium field. You can change it in the menu.
+sıradaki maç: büyük saha. menüden değiştirebilirsin.|Next match: large field. You can change it in the menu.
+saha: küçük. menüden değiştirebilirsin.|Field: Small. You can change it in the menu.
+saha: orta. menüden değiştirebilirsin.|Field: Medium. You can change it in the menu.
+saha: büyük. menüden değiştirebilirsin.|Field: Large. You can change it in the menu.
+zaten en büyük sahadasın. menüden değiştirebilirsin.|You're already on the largest field. You can change it in the menu.
+zaten en küçük sahadasın. menüden değiştirebilirsin.|You're already on the smallest field. You can change it in the menu.
+kale:|Goal:
+internetin çalışıyor ama oda kurulamadı. birazdan ya da başka bir ağda yeniden dene.|Your internet works, but the room couldn't be created. Try again shortly or on another network.
+oyunun bir parçası gelmedi. internetini kontrol edip tekrar dene.|Part of the game didn't arrive. Check your internet and try again.
+görünüm hâlâ hazırlanıyor…|Still getting the graphics ready…
+sade görünümle aç|Open with simple graphics
+yen, {} çık|Beat it, reach {}
+kalesinden çıkmaz.|Never leaves the goal.
+köşelere vur.|Aim for the corners.
+hep ileri koşar.|Always runs forward.
+boş kalesini kolla.|Watch for the empty goal.
+kalesinden az çıkar.|Rarely leaves the goal.`;

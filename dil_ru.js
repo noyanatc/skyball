@@ -1419,4 +1419,14 @@ saha: orta. menüden değiştirebilirsin.|Поле: среднее. Сменит
 saha: büyük. menüden değiştirebilirsin.|Поле: большое. Сменить можно в меню.
 zaten en büyük sahadasın. menüden değiştirebilirsin.|Ты уже на самом большом поле. Сменить можно в меню.
 zaten en küçük sahadasın. menüden değiştirebilirsin.|Ты уже на самом маленьком поле. Сменить можно в меню.
-kale:|Ворота:`;
+kale:|Ворота:
+internetin çalışıyor ama oda kurulamadı. birazdan ya da başka bir ağda yeniden dene.|Интернет работает, но создать комнату не получилось. Попробуй чуть позже или через другую сеть.
+oyunun bir parçası gelmedi. internetini kontrol edip tekrar dene.|Часть игры не загрузилась. Проверь интернет и попробуй еще раз.
+görünüm hâlâ hazırlanıyor…|Графика еще готовится…
+sade görünümle aç|Открыть с простой графикой
+yen, {} çık|Победи, впереди {}
+kalesinden çıkmaz.|Из ворот ни шагу.
+köşelere vur.|Бей по углам.
+hep ileri koşar.|Вечно рвется вперед.
+boş kalesini kolla.|Лови момент, когда ворота пусты.
+kalesinden az çıkar.|Из ворот выходит редко.`;

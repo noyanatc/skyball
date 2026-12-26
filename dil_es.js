@@ -1419,4 +1419,14 @@ saha: orta. menüden değiştirebilirsin.|Cancha: Mediana. Puedes cambiarla en e
 saha: büyük. menüden değiştirebilirsin.|Cancha: Grande. Puedes cambiarla en el menú.
 zaten en büyük sahadasın. menüden değiştirebilirsin.|Ya juegas en la cancha más grande. Puedes cambiarla en el menú.
 zaten en küçük sahadasın. menüden değiştirebilirsin.|Ya juegas en la cancha más pequeña. Puedes cambiarla en el menú.
-kale:|Portería:`;
+kale:|Portería:
+internetin çalışıyor ama oda kurulamadı. birazdan ya da başka bir ağda yeniden dene.|Tu internet funciona, pero no se pudo crear la sala. Prueba de nuevo en un momento o con otra red.
+oyunun bir parçası gelmedi. internetini kontrol edip tekrar dene.|Falta una parte del juego. Revisa tu internet y reinténtalo.
+görünüm hâlâ hazırlanıyor…|Los gráficos aún se preparan…
+sade görünümle aç|Abrir con gráficos simples
+yen, {} çık|Gánale y sube a {}
+kalesinden çıkmaz.|Nunca sale de su portería.
+köşelere vur.|Apunta a las esquinas.
+hep ileri koşar.|Siempre corre al ataque.
+boş kalesini kolla.|Aprovecha su portería vacía.
+kalesinden az çıkar.|Casi no sale de su portería.`;

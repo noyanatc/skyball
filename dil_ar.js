@@ -1422,4 +1422,14 @@ saha: orta. menüden değiştirebilirsin.|الملعب: متوسط. يمكنك �
 saha: büyük. menüden değiştirebilirsin.|الملعب: كبير. يمكنك تغييره من القائمة.
 zaten en büyük sahadasın. menüden değiştirebilirsin.|أنت في أكبر ملعب بالفعل. يمكنك تغييره من القائمة.
 zaten en küçük sahadasın. menüden değiştirebilirsin.|أنت في أصغر ملعب بالفعل. يمكنك تغييره من القائمة.
-kale:|المرمى:`;
+kale:|المرمى:
+internetin çalışıyor ama oda kurulamadı. birazdan ya da başka bir ağda yeniden dene.|الإنترنت لديك يعمل، لكن تعذّر إنشاء الغرفة. حاول مرة أخرى بعد قليل أو من شبكة أخرى.
+oyunun bir parçası gelmedi. internetini kontrol edip tekrar dene.|لم يصل جزء من اللعبة. تحقق من الإنترنت وحاول مجددًا.
+görünüm hâlâ hazırlanıyor…|ما زال تجهيز الرسوم مستمرًا…
+sade görünümle aç|افتح برسوم بسيطة
+yen, {} çık|اهزمه واصعد إلى {}
+kalesinden çıkmaz.|لا يغادر مرماه.
+köşelere vur.|صوّب نحو الزوايا.
+hep ileri koşar.|يهاجم دائمًا.
+boş kalesini kolla.|استغل مرماه الخالي.
+kalesinden az çıkar.|نادرًا ما يغادر مرماه.`;

@@ -1418,4 +1418,14 @@ saha: orta. menüden değiştirebilirsin.|Lapangan: Sedang. Bisa diubah di menu.
 saha: büyük. menüden değiştirebilirsin.|Lapangan: Besar. Bisa diubah di menu.
 zaten en büyük sahadasın. menüden değiştirebilirsin.|Kamu sudah di lapangan terbesar. Bisa diubah di menu.
 zaten en küçük sahadasın. menüden değiştirebilirsin.|Kamu sudah di lapangan terkecil. Bisa diubah di menu.
-kale:|Gawang:`;
+kale:|Gawang:
+internetin çalışıyor ama oda kurulamadı. birazdan ya da başka bir ağda yeniden dene.|Internetmu berfungsi, tapi ruangan tidak bisa dibuat. Coba lagi sebentar lagi atau pakai jaringan lain.
+oyunun bir parçası gelmedi. internetini kontrol edip tekrar dene.|Sebagian game belum terunduh. Cek internetmu, lalu coba lagi.
+görünüm hâlâ hazırlanıyor…|Grafik masih disiapkan…
+sade görünümle aç|Buka dengan grafik sederhana
+yen, {} çık|Kalahkan, naik ke {}
+kalesinden çıkmaz.|Tidak pernah keluar dari gawang.
+köşelere vur.|Incar pojoknya.
+hep ileri koşar.|Selalu maju menyerang.
+boş kalesini kolla.|Incar gawangnya yang kosong.
+kalesinden az çıkar.|Jarang keluar dari gawang.`;

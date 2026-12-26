@@ -1421,4 +1421,14 @@ saha: orta. menüden değiştirebilirsin.|Field: Medium. You can change it in th
 saha: büyük. menüden değiştirebilirsin.|Field: Large. You can change it in the menu.
 zaten en büyük sahadasın. menüden değiştirebilirsin.|You're already on the largest field. You can change it in the menu.
 zaten en küçük sahadasın. menüden değiştirebilirsin.|You're already on the smallest field. You can change it in the menu.
-kale:|Goal:`;
+kale:|Goal:
+internetin çalışıyor ama oda kurulamadı. birazdan ya da başka bir ağda yeniden dene.|Your internet works, but the room couldn't be created. Try again shortly or on another network.
+oyunun bir parçası gelmedi. internetini kontrol edip tekrar dene.|Part of the game didn't arrive. Check your internet and try again.
+görünüm hâlâ hazırlanıyor…|Still getting the graphics ready…
+sade görünümle aç|Open with simple graphics
+yen, {} çık|Beat it, reach {}
+kalesinden çıkmaz.|Never leaves the goal.
+köşelere vur.|Aim for the corners.
+hep ileri koşar.|Always runs forward.
+boş kalesini kolla.|Watch for the empty goal.
+kalesinden az çıkar.|Rarely leaves the goal.`;

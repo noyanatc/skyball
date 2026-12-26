@@ -1418,4 +1418,14 @@ saha: orta. menüden değiştirebilirsin.|경기장: 중간. 메뉴에서 바꿀
 saha: büyük. menüden değiştirebilirsin.|경기장: 큼. 메뉴에서 바꿀 수 있어요.
 zaten en büyük sahadasın. menüden değiştirebilirsin.|이미 가장 큰 경기장이에요. 메뉴에서 바꿀 수 있어요.
 zaten en küçük sahadasın. menüden değiştirebilirsin.|이미 가장 작은 경기장이에요. 메뉴에서 바꿀 수 있어요.
-kale:|골대:`;
+kale:|골대:
+internetin çalışıyor ama oda kurulamadı. birazdan ya da başka bir ağda yeniden dene.|인터넷은 연결되어 있지만 방을 만들지 못했어요. 잠시 후나 다른 네트워크에서 다시 해 보세요.
+oyunun bir parçası gelmedi. internetini kontrol edip tekrar dene.|게임 일부가 오지 않았어요. 인터넷을 확인하고 다시 시도하세요.
+görünüm hâlâ hazırlanıyor…|아직 화면을 준비하고 있어요…
+sade görünümle aç|간단한 화면으로 열기
+yen, {} çık|이기면 {} 진입
+kalesinden çıkmaz.|골대를 절대 안 비워요.
+köşelere vur.|구석을 노려요.
+hep ileri koşar.|늘 앞으로만 달려요.
+boş kalesini kolla.|빈 골대를 노려요.
+kalesinden az çıkar.|골대를 잘 안 비워요.`;
