@@ -1,0 +1,1 @@
+window.SKYBALL_APP={server:"p2p",web:!0,version:"0.1.0"};
